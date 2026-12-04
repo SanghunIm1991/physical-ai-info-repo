@@ -144,5 +144,5 @@ Isaac Lab・Isaac GR00T・Cosmos の使い方の詳細は、このリポジト�
 - Thor 向けの手引きと推論の道具の一覧: [Jetson AI Lab](https://www.jetson-ai-lab.com/)
 - JetPack 7.2 の Holoscan・DeepStream の版: [JetPack 7.2 の配布のページ](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2)
 - Isaac GR00T の構成・追加学習・TensorRT への変換・Thor での速さ: [Isaac GR00T の公式リポジトリ](https://github.com/NVIDIA/Isaac-GR00T)・[展開の手引き](https://github.com/NVIDIA/Isaac-GR00T/blob/main/scripts/deployment/README.md)（このリポジトリの [`topics/gr00t.md`](../topics/gr00t.md)、確認日 2026-11-13）
-- LEAPP と Isaac ROS Deploy: [LEAPP での書き出しの公式の文書](https://isaac-sim.github.io/IsaacLab/v3.0.0/source/policy_deployment/05_leapp/exporting_policies_with_leapp.html)（確認日 2026-12-04）・[Isaac ROS Deploy の公式リポジトリ](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy)（このリポジトリの [`topics/isaac-lab.md`](../topics/isaac-lab.md#leapp-と-isaac-ros-deploy)、確認日 2026-10-18）
+- LEAPP と Isaac ROS Deploy: [LEAPP での書き出しの公式の文書](https://isaac-sim.github.io/IsaacLab/v3.0.0/source/policy_deployment/05_leapp/exporting_policies_with_leapp.html)（確認日 2026-12-05）・[Isaac ROS Deploy の公式リポジトリ](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy)（このリポジトリの [`topics/isaac-lab.md`](../topics/isaac-lab.md#leapp-と-isaac-ros-deploy)、確認日 2026-10-18）
 - Isaac Lab 3.0 で Isaac Sim なしで動く部分: [Isaac Lab のリリースの一覧（GitHub）](https://github.com/isaac-sim/IsaacLab/releases)

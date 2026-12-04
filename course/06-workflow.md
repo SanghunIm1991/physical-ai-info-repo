@@ -173,6 +173,6 @@ LEAPP には、書き出せない処理（テンソルの値で分岐が変わ�
 この章の説明は、次の資料を読んで、このリポジトリの言葉で書いたものです（文章・図の転載はしていません）。
 
 - 版の組み合わせ（確認日 2026-12-04）: [Jetson AGX Thor 開発キットの手引き（Quick Start）](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/quick_start.html)・[Isaac ROS のリリースノート](https://nvidia-isaac-ros.github.io/releases/index.html)・[Isaac Sim のリリースの一覧](https://github.com/isaac-sim/IsaacSim/releases)・[Isaac Lab のリリースの一覧](https://github.com/isaac-sim/IsaacLab/releases)
-- 強化学習の方策の作例（確認日 2026-12-05）: [Isaac Lab の公式の文書](https://isaac-sim.github.io/IsaacLab/)（歯車の挿入の作例・時間の刻み・LEAPP）・[Isaac ROS Deploy の公式リポジトリ](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy)。このリポジトリの [`topics/isaac-lab.md`](../topics/isaac-lab.md)
+- 強化学習の方策の作例（確認日 2026-12-05）: Isaac Lab 3.0.0 の公式の文書の[歯車の挿入の作例](https://isaac-sim.github.io/IsaacLab/v3.0.0/source/policy_deployment/02_gear_assembly/gear_assembly_policy.html)・[LEAPP での書き出し](https://isaac-sim.github.io/IsaacLab/v3.0.0/source/policy_deployment/05_leapp/exporting_policies_with_leapp.html)・[Isaac ROS Deploy の公式リポジトリ](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy)。このリポジトリの [`topics/isaac-lab.md`](../topics/isaac-lab.md)
 - VLA の作例（確認日 2026-11-13）: [Isaac GR00T の公式リポジトリ](https://github.com/NVIDIA/Isaac-GR00T)（データの形式・追加学習・評価・展開の手引き・サーバーとクライアント）。このリポジトリの [`topics/gr00t.md`](../topics/gr00t.md)
 - SIL と HIL: [Isaac Sim の Reference Architecture](https://docs.isaacsim.omniverse.nvidia.com/latest/introduction/reference_architecture.html)（確認日 2026-12-04）
