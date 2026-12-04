@@ -2,6 +2,11 @@
 
 追加・見直し・アーカイブへの移動を、新しいものを上にして記録します。日付は YYYY-MM-DD です。
 
+## 2026-12-04
+
+- 教材 `course/` を追加（Jetson Thor と Isaac Sim でのフィジカルAI開発。第1章 開発の全体像、第2章 Isaac Sim の仕組み、第3章 Isaac Sim を動かす道筋、第4章 Jetson Thor の基礎、第5章 ツールの選び方、第6章 Jetson Thor での開発のワークフロー、用語集）。図を4つ追加（`img/course_*.svg`）
+- GitHub Pages で読むための設定 `_config.yml` を追加。README から教材へ案内した
+
 ## 2026-11-13
 
 - `topics/cosmos.md` を追加（NVIDIA Cosmos を使ったフィジカルAIの開発。エンジニア向けの開発の要点〈版と系譜・2つの塔の構成・動かす・追加学習・ロボットでの使い方・注意点〉と5項目: Cosmos Framework、Cosmos Curator、Cosmos Evaluator、Cosmos 3 の作例集、Cosmos 3 の開発元の技術解説）

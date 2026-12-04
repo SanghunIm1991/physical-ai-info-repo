@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 430" width="790" height="430" font-family="sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect x="0" y="0" width="790" height="430" fill="#ffffff"/>
+<polyline points="530,360 250,360" fill="none" stroke="#555555" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="250,295 530,295" fill="none" stroke="#555555" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="530,150 250,150" fill="none" stroke="#555555" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="250,85 530,85" fill="none" stroke="#555555" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="30" y="40" width="220" height="360" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="140.0" y="207.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">学習</text>
+<text x="140.0" y="225.0" font-size="12" text-anchor="middle" fill="#222222">大きな GPU の計算機</text>
+<text x="140.0" y="243.0" font-size="12" text-anchor="middle" fill="#222222">クラウド</text>
+<rect x="530" y="40" width="230" height="150" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="645.0" y="102.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">シミュレーション</text>
+<text x="645.0" y="120.0" font-size="12" text-anchor="middle" fill="#222222">RTX の GPU の計算機</text>
+<text x="645.0" y="138.0" font-size="12" text-anchor="middle" fill="#222222">Isaac Sim・Isaac Lab</text>
+<rect x="530" y="250" width="230" height="150" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="645.0" y="312.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">ロボットの上での実行</text>
+<text x="645.0" y="330.0" font-size="12" text-anchor="middle" fill="#222222">Jetson Thor</text>
+<text x="645.0" y="348.0" font-size="12" text-anchor="middle" fill="#222222">センサー・モーター</text>
+<text x="390" y="77" font-size="12" text-anchor="middle" fill="#222222">評価するモデル</text>
+<text x="390" y="142" font-size="12" text-anchor="middle" fill="#222222">合成したデータ・評価の結果</text>
+<text x="390" y="287" font-size="12" text-anchor="middle" fill="#222222">学習したモデル</text>
+<text x="390" y="352" font-size="12" text-anchor="middle" fill="#222222">実機で集めたデータ</text>
+</svg>

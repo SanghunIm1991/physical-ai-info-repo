@@ -1,0 +1,14 @@
+# GitHub Pages（ブランチからの公開・標準の Jekyll）の設定
+# README.md がサイトの入口になり、Markdown は .html に変換される。
+title: フィジカルAI 最新情報まとめと教材（日本語）
+description: フィジカルAI（Embodied AI）の最新情報の整理と、Jetson Thor と Isaac Sim を軸にした開発の教材
+lang: ja
+
+# <details> の中の Markdown（mermaid 版の図のコードなど）も変換させる
+kramdown:
+  parse_block_html: true
+
+# サイトに載せないもの（リポジトリでは読める）
+exclude:
+  - CLAUDE.md
+  - local/

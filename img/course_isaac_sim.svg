@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 450" width="830" height="450" font-family="sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect x="0" y="0" width="830" height="450" fill="#ffffff"/>
+<rect x="20" y="20" width="500" height="410" rx="8" fill="#f7f7f7" stroke="#888888" stroke-width="1.5"/>
+<rect x="580" y="20" width="230" height="410" rx="8" fill="#f7f7f7" stroke="#888888" stroke-width="1.5"/>
+<polyline points="520,225 580,225" fill="none" stroke="#555555" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="270" y="44" font-size="14" font-weight="bold" text-anchor="middle" fill="#222222">Isaac Sim</text>
+<rect x="40" y="60" width="460" height="66" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="270.0" y="89.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">外とのつなぎ方</text>
+<text x="270.0" y="107.0" font-size="12" text-anchor="middle" fill="#222222">Python・ROS 2 Bridge</text>
+<rect x="40" y="140" width="460" height="66" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="270.0" y="169.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">拡張と OmniGraph</text>
+<text x="270.0" y="187.0" font-size="12" text-anchor="middle" fill="#222222">機能を足す部品と、処理をつなぐグラフ</text>
+<rect x="40" y="220" width="222" height="104" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="151.0" y="250.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">物理</text>
+<text x="151.0" y="268.0" font-size="12" text-anchor="middle" fill="#222222">PhysX または Newton</text>
+<text x="151.0" y="286.0" font-size="12" text-anchor="middle" fill="#222222">物理で作るセンサー</text>
+<text x="151.0" y="304.0" font-size="12" text-anchor="middle" fill="#222222">（IMU・接触）</text>
+<rect x="278" y="220" width="222" height="104" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="389.0" y="250.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">描画</text>
+<text x="389.0" y="268.0" font-size="12" text-anchor="middle" fill="#222222">RTX の描画</text>
+<text x="389.0" y="286.0" font-size="12" text-anchor="middle" fill="#222222">描画で作るセンサー</text>
+<text x="389.0" y="304.0" font-size="12" text-anchor="middle" fill="#222222">（カメラ・LiDAR・レーダー）</text>
+<rect x="40" y="338" width="460" height="70" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="270.0" y="369.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">場面</text>
+<text x="270.0" y="387.0" font-size="12" text-anchor="middle" fill="#222222">OpenUSD のステージ</text>
+<text x="695" y="44" font-size="14" font-weight="bold" text-anchor="middle" fill="#222222">使い方</text>
+<rect x="595" y="60" width="200" height="78" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="695.0" y="95.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">学習用データの合成</text>
+<text x="695.0" y="113.0" font-size="12" text-anchor="middle" fill="#222222">Replicator</text>
+<rect x="595" y="150" width="200" height="78" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="695.0" y="185.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">ロボットの学習</text>
+<text x="695.0" y="203.0" font-size="12" text-anchor="middle" fill="#222222">Isaac Lab</text>
+<rect x="595" y="240" width="200" height="78" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="695.0" y="275.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">ソフトウェアの試験</text>
+<text x="695.0" y="293.0" font-size="12" text-anchor="middle" fill="#222222">SIL</text>
+<rect x="595" y="330" width="200" height="78" rx="8" fill="#eef3fb" stroke="#3b5b8c" stroke-width="1.5"/>
+<text x="695.0" y="365.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">実機の計算機をつないだ試験</text>
+<text x="695.0" y="383.0" font-size="12" text-anchor="middle" fill="#222222">HIL</text>
+</svg>

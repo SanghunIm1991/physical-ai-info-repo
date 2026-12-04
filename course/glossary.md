@@ -1,0 +1,93 @@
+# 用語集
+
+この教材（[`course/`](README.md)）に出てくる用語の短い説明です。詳しい説明は、「章」の列の章にあります。説明の冒頭の「元の語」は、用語を覚える手がかりとして、元の英単語とその短い意味、略語なら元の綴りを示したものです。製品名などで元の語の意味がはっきりしないものは、元の語を書いていません。
+
+## 計算機とハードウェア
+
+| 用語 | 説明 | 章 |
+|---|---|---|
+| Jetson Thor | 元の語: Thor〈北欧神話の雷の神の名〉。ロボットに載せて AI を動かすための NVIDIA の計算機。部品（T5000・T4000）として売られる | 第4章 |
+| 開発キット | Jetson の部品に、キャリアボード・電源・SSD などを付けて、すぐ使えるようにした一式。Jetson AGX Thor 開発キットは T5000 を使う | 第4章 |
+| キャリアボード | 元の語: carrier〈運ぶもの〉＋ board〈基板〉。Jetson の部品を差して使う基板。電源・端子・カメラの接続口を持つ | 第4章 |
+| RT コア | 元の語: RT は Ray Tracing〈光線の追跡〉の略。光線が物体に当たって跳ね返る計算を速く行う、NVIDIA の GPU の専用の回路。Isaac Sim に必須 | 第2章・第3章 |
+| GPU のメモリ（VRAM） | 元の語: VRAM は Video Random Access Memory の略。GPU が計算に使うメモリ。Isaac Sim は 16 GB 以上を求める | 第3章 |
+| MIG | 元の語: Multi-Instance GPU の略。1つの GPU を、互いに干渉しない複数の区画に分ける仕組み。Thor の T5000 では JetPack 7.2 の時点で技術の試用の扱い | 第4章 |
+| Holoscan Sensor Bridge | カメラなどのセンサーを Ethernet でつなぎ、データを GPU のメモリへ直接送る仕組み | 第4章 |
+| DGX Spark | NVIDIA の Arm の小型の計算機。Arm の計算機で Isaac Sim に対応するのは、確認日の時点でこれだけ | 第3章 |
+| NVMe | 元の語: Non-Volatile Memory Express の略。高速な SSD をつなぐ規格。Thor の開発キットは NVMe の SSD に OS を入れる | 第4章 |
+
+## 数値の形式と性能
+
+| 用語 | 説明 | 章 |
+|---|---|---|
+| FP4・FP8・FP16 | 元の語: FP は floating point〈浮動小数点〉の略、数字はビット数。数値を表すビット数が少ないほど、計算が速くメモリも少ないが、精度は下がる | 第4章 |
+| TFLOPS | 元の語: tera floating-point operations per second〈1 秒あたりの浮動小数点の計算の回数。tera は「兆」〉の略。計算の性能の目安。数値の形式によって値が変わる | 第4章 |
+| 量子化 | 元の語: quantization〈連続の量を、とびとびの値で表すこと〉。モデルの数値を短いビット数で表して、速くし、メモリを減らす手法 | 第5章 |
+| NVFP4 | NVIDIA の 4 ビットの浮動小数点の形式。Thor の GPU が対応する | 第5章 |
+
+## ソフトウェアの土台
+
+| 用語 | 説明 | 章 |
+|---|---|---|
+| JetPack | Jetson の土台のソフトウェアの一式。OS（Jetson Linux）と、CUDA・TensorRT などの計算の部品を含む。Thor は JetPack 7 系 | 第4章 |
+| Jetson Linux | Jetson 用の OS。JetPack 7.2 では Ubuntu 24.04 が土台 | 第4章 |
+| SBSA | 元の語: Server Base System Architecture の略。Arm のサーバーの標準の構成。Thor の JetPack 7 はこれに沿う | 第4章 |
+| CUDA | NVIDIA の GPU で計算するための土台 | 第4章 |
+| TensorRT | 学習したモデルを、その GPU 向けに最適化した「エンジン」に変えて実行する道具。エンジンは作った GPU の世代（アーキテクチャ）に合わせたもので、ほかの世代の GPU では作り直す | 第4章・第5章 |
+| TensorRT Edge-LLM | LLM と VLM を Jetson のような機器の上で効率よく動かすための、オープンソースの C++ の SDK | 第5章 |
+| vLLM | LLM・VLM をサーバーとして動かす、広く使われるオープンソースの道具 | 第5章 |
+| ONNX | 元の語: Open Neural Network Exchange〈開かれた、ニューラルネットワークの受け渡し〉の略。ネットワークの形を、道具の間で受け渡すための共通の形式 | 第5章・第6章 |
+| SDK | 元の語: Software Development Kit〈ソフトウェアの開発の道具一式〉の略 | 第4章 |
+| コンテナ | 元の語: container〈入れ物〉。アプリと、それが動くのに要る部品を1つにまとめ、ほかの環境から切り離して動かす仕組み。Docker が代表 | 第3章・第4章 |
+| NVIDIA Container Toolkit | コンテナから GPU を使えるようにする道具 | 第3章・第4章 |
+| NGC | NVIDIA の、コンテナやモデルの配布の場所 | 第3章・第4章 |
+| `nvpmodel`・`jetson_clocks`・`tegrastats` | Jetson の電力のモードを選ぶ道具、クロックを最大に固定する道具、使用状況と電力を表示する道具 | 第4章 |
+
+## シミュレーション
+
+| 用語 | 説明 | 章 |
+|---|---|---|
+| Isaac Sim | 元の語: Sim は simulation〈模擬〉の略。NVIDIA のロボット向けのシミュレータ。Omniverse の上で動く | 第2章 |
+| OpenUSD | 元の語: USD は Universal Scene Description〈汎用の場面の記述〉の略。3D の場面を記述する形式。Isaac Sim の場面の土台 | 第2章 |
+| ステージ | 元の語: stage〈舞台〉。OpenUSD で、今開いている場面の全体 | 第2章 |
+| プリム | 元の語: prim（OpenUSD の用語集の定義は「USD の主な入れ物の要素」）。ステージの中の1つ1つの要素 | 第2章 |
+| PhysX | NVIDIA の物理エンジン。Isaac Sim の物理の計算に使われる | 第2章 |
+| Newton | GPU で動く物理エンジン。Isaac Lab 3.0 で、Isaac Sim なしで使える物理の1つ | 第2章・第3章 |
+| Omniverse・Omniverse Kit | Omniverse は、3D の仮想の世界を作るための NVIDIA のライブラリと道具の集まり。Kit は、その上のアプリケーションを組み立てる土台で、Isaac Sim は Kit の上に作られている | 第2章 |
+| 関節機構 | 元の語: articulation〈関節でつながること〉。関節でつながった剛体の組。ロボットはこれとして扱われる | 第2章 |
+| 拡張 | 元の語: extension〈付け足し〉。Isaac Sim の機能を足す部品 | 第2章 |
+| OmniGraph | 処理を箱と線でつないで組み立てる、Omniverse の仕組み | 第2章 |
+| Replicator | Isaac Sim で、学習用のデータ（画像と正解のラベル）を合成するための拡張と道具の集まり | 第2章 |
+| ROS 2 Bridge | Isaac Sim と ROS 2 のソフトウェアをつなぐ拡張 | 第2章 |
+| LiDAR | 元の語: Light Detection and Ranging〈光による検出と距離の測定〉の略。レーザーで周りの物までの距離を測るセンサー | 第2章 |
+| IMU | 元の語: Inertial Measurement Unit〈慣性の計測の装置〉の略。加速度と角速度を測るセンサー | 第2章 |
+| ストリーミング | 元の語: streaming〈流し続けること〉。遠くの計算機の画面を、ネットワーク越しに手元に送り続ける仕組み。Isaac Sim のストリーミングには認証も暗号化も無い | 第3章 |
+| WebRTC | 元の語: Web Real-Time Communication〈Web の実時間の通信〉の略。ブラウザなどで映像を送るための標準の仕組み | 第3章 |
+| Isaac Launchable | Isaac Sim と Isaac Lab を、ブラウザだけで試せる、クラウドの設定済みの環境 | 第3章 |
+
+## 学習とモデル
+
+| 用語 | 説明 | 章 |
+|---|---|---|
+| Isaac Lab | ロボットの学習（強化学習・模倣学習）のための NVIDIA の枠組み。多数の仮想のロボットを GPU で同時に動かす | 第2章・第5章 |
+| 方策 | 元の語: policy〈方針〉。観測から動作を決める規則。強化学習ではネットワークとして学ばせる | 第5章 |
+| VLA | 元の語: Vision-Language-Action〈映像・言語・動作〉の略。映像と言葉の指示から、動作を出すモデル | 第5章 |
+| VLM | 元の語: Vision-Language Model〈映像と言語のモデル〉の略。映像と言葉を扱い、言葉で答えるモデル | 第5章 |
+| Isaac GR00T | NVIDIA の、人型ロボットなどに向けた VLA | 第5章・第6章 |
+| LEAPP | 元の語: Lightweight Export Annotations for Policy Pipelines の略。Isaac Lab の方策を、観測の作り方と行動の変換まで含めて書き出す道具 | 第5章・第6章 |
+| ドメインランダム化 | 元の語: domain〈領域〉＋ randomization〈無作為にすること〉。学習のとき、物理や見た目の条件をばらつかせ、実機の差に強くする手法 | 第6章 |
+| 刻み（ステップ） | 元の語: step〈一歩〉。制御やシミュレーションの1回分の時間。VLA は、この先の複数の刻みの動作をまとめて出す（Isaac GR00T N1.7 は 40 刻み分） | 第5章・第6章 |
+| 開ループ・閉ループ | 元の語: open loop〈開いた輪〉・closed loop〈閉じた輪〉。モデルの出力が次の入力に戻らない評価と、戻る（モデルの動作で場面が変わる）評価 | 第6章 |
+
+## ロボットのソフトウェアと開発の進め方
+
+| 用語 | 説明 | 章 |
+|---|---|---|
+| ROS 2 | 元の語: ROS は Robot Operating System の略。ロボットのソフトウェアの部品（ノード）を、トピック（データの流れ）でつなぐ枠組み。Isaac ROS 5 は版 Lyrical Luth に対応 | 第5章 |
+| Isaac ROS | ROS 2 で使う、NVIDIA の GPU で速く動くパッケージの集まり | 第5章 |
+| Isaac ROS Deploy | LEAPP で書き出した方策を、ROS 2 の上で NVIDIA Triton で推論して動かすパッケージの集まり | 第5章・第6章 |
+| Holoscan SDK | センサーのデータを流れとして受け取り、GPU で処理する SDK | 第5章 |
+| SIL | 元の語: Software in the Loop〈ソフトウェアを輪の中に入れる〉の略。ロボットのソフトウェアを普通の計算機で動かし、シミュレーションにつないで確かめること | 第2章・第6章 |
+| HIL | 元の語: Hardware in the Loop〈ハードウェアを輪の中に入れる〉の略。ロボットに載せる本番の計算機（Jetson など）をシミュレーションにつないで確かめること | 第2章・第6章 |
+| CI/CD | 元の語: Continuous Integration / Continuous Delivery（または Continuous Deployment）〈継続的な統合・継続的な提供〉の略。変更のたびに自動で試験し、届ける進め方 | 第2章 |
+| 合成データ（SDG） | 元の語: SDG は Synthetic Data Generation〈合成のデータの生成〉の略。シミュレーションで作った学習用のデータ | 第2章 |
