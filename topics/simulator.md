@@ -62,7 +62,7 @@
 - **一次情報**: [Isaac Sim の公式リポジトリ](https://github.com/isaac-sim/IsaacSim)・[Isaac Lab の公式リポジトリ](https://github.com/isaac-sim/IsaacLab)・[Isaac Lab の論文 arXiv:2511.04831](https://arxiv.org/abs/2511.04831)
 - **種類**: OSS
 - **ライセンス**: Isaac Sim のリポジトリのソフトウェアは Apache-2.0。ただし、作る・使うには、NVIDIA の別の条件の部品（Omniverse Kit SDK・3D モデルなど）が要る。Isaac Lab は BSD-3-Clause（一部の拡張は Apache-2.0）で、Isaac Sim と組み合わせて使う場合は、Isaac Sim 側の条件もかかわる
-- **状態**: 実用（Isaac Sim は正式なリリースが続いており、確認日の時点の最新は 6.2.0〈2026-10-14〉。Isaac Lab の正式な版の最新は 2.3.2〈2026-02-02〉で、3.0 は先行の版〈3.0.0-EA、2026-09-16〉の段階）。Isaac Sim の README が示す GPU の要件は、NVIDIA の GPU（ワークステーションでは RTX 4080 以上）
+- **状態**: 実用（Isaac Sim は正式なリリースが続いており、確認日の時点の最新は 6.2.0〈2026-10-14〉。Isaac Lab の正式な版の最新は 3.0.0〈2026-10-20〉で、Isaac Sim 6.2 を対象にしている〈Isaac Lab の版は 2026-12-05 に確かめ直した〉）。Isaac Sim の README が示す GPU の要件は、NVIDIA の GPU（ワークステーションでは RTX 4080 以上）
 - **確認日**: 2026-10-17
 - **情報源**: 一次
 

@@ -112,7 +112,7 @@ Thor の上で、本番と同じソフトウェアとエンジンを動かし、
 | ⑤ | 学習の計算機 → Thor | LEAPP で、方策のネットワークだけでなく、観測の作り方と行動の変換まで含めて書き出す（既定は ONNX） | LEAPP |
 | ⑥⑦ | Thor | 書き出した方策を、ROS 2 の上で、NVIDIA Triton で推論して動かす。入出力を ROS のトピックや ros2_control（ROS 2 の制御の枠組み）につなぐ | Isaac ROS Deploy |
 
-この作例で、実機での失敗の原因になりやすい点を、Isaac Lab の手引き（歯車の挿入の作例）の教訓から挙げます。
+この作例で、実機での失敗の原因になりやすい点を挙げます（1つめと2つめは Isaac Lab の手引き〈歯車の挿入の作例〉の教訓による。3つめは、周期の決まり方は Isaac Lab の環境の説明により、周期を合わせることはこのリポジトリの整理）。
 
 - 観測には、実機で手に入る値だけを使う。カメラで推定する値には、実際の誤差に合わせたノイズを加えて学習させる。
 - 関節の静止摩擦を模擬する。模擬しないと、方策は「指令した位置にぴったり届く」前提で動いてしまう。
@@ -173,6 +173,6 @@ LEAPP には、書き出せない処理（テンソルの値で分岐が変わ�
 この章の説明は、次の資料を読んで、このリポジトリの言葉で書いたものです（文章・図の転載はしていません）。
 
 - 版の組み合わせ（確認日 2026-12-04）: [Jetson AGX Thor 開発キットの手引き（Quick Start）](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/quick_start.html)・[Isaac ROS のリリースノート](https://nvidia-isaac-ros.github.io/releases/index.html)・[Isaac Sim のリリースの一覧](https://github.com/isaac-sim/IsaacSim/releases)・[Isaac Lab のリリースの一覧](https://github.com/isaac-sim/IsaacLab/releases)
-- 強化学習の方策の作例（確認日 2026-10-18）: [Isaac Lab の公式の文書](https://isaac-sim.github.io/IsaacLab/)（歯車の挿入の作例・時間の刻み・LEAPP）・[Isaac ROS Deploy の公式リポジトリ](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy)。このリポジトリの [`topics/isaac-lab.md`](../topics/isaac-lab.md)
+- 強化学習の方策の作例（確認日 2026-12-05）: [Isaac Lab の公式の文書](https://isaac-sim.github.io/IsaacLab/)（歯車の挿入の作例・時間の刻み・LEAPP）・[Isaac ROS Deploy の公式リポジトリ](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy)。このリポジトリの [`topics/isaac-lab.md`](../topics/isaac-lab.md)
 - VLA の作例（確認日 2026-11-13）: [Isaac GR00T の公式リポジトリ](https://github.com/NVIDIA/Isaac-GR00T)（データの形式・追加学習・評価・展開の手引き・サーバーとクライアント）。このリポジトリの [`topics/gr00t.md`](../topics/gr00t.md)
 - SIL と HIL: [Isaac Sim の Reference Architecture](https://docs.isaacsim.omniverse.nvidia.com/latest/introduction/reference_architecture.html)（確認日 2026-12-04）

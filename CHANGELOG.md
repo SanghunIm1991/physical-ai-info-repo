@@ -2,6 +2,12 @@
 
 追加・見直し・アーカイブへの移動を、新しいものを上にして記録します。日付は YYYY-MM-DD です。
 
+## 2026-12-05
+
+- `topics/isaac-lab.md` の全項目を確かめ直した（Isaac Lab 3.0.0 が 2026-10-20 に正式に公開されたことを反映し、Isaac Lab 3.0 の状態を「実用」に変更。版の選び方の表と選び方の軸、互換性のない変更、RSL-RL〈6.0.0〉・skrl〈2.1.2〉・Isaac Lab-Arena〈0.4〉・LEAPP と Isaac ROS Deploy の状態を更新。公式の文書の URL を、文書のサイトから無くなった `release/3.0.0` の版と、次の版の開発中になった `main` の版から、版を固定した `v3.0.0`・`v2.3.2` に差し替えた。アクチュエータのモデル・模倣学習の数値・歯車の挿入の教訓の記述を、出典どおりに直した）
+- `topics/simulator.md` の Isaac Sim と Isaac Lab の状態を、Isaac Lab 3.0.0 の公開に合わせて直した
+- 教材の第3章の `nvidia-smi` の期待する結果を、表示の例から文章の説明に直した。用語集・第5章の LEAPP の URL・第6章の出典の書き方・第2章の `topics/isaac-lab.md` の時点の注記を直した
+
 ## 2026-12-04
 
 - 教材 `course/` を追加（Jetson Thor と Isaac Sim でのフィジカルAI開発。第1章 開発の全体像、第2章 Isaac Sim の仕組み、第3章 Isaac Sim を動かす道筋、第4章 Jetson Thor の基礎、第5章 ツールの選び方、第6章 Jetson Thor での開発のワークフロー、用語集）。図を4つ追加（`img/course_*.svg`）

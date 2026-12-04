@@ -53,12 +53,7 @@ Windows か Linux の PC に NVIDIA の GPU が載っていれば、ドライバ
 nvidia-smi
 ```
 
-**期待する結果**（`nvidia-smi` の一般的な表示から想定した例。GPU の名前と数値は PC によって変わる）
-
-```text
-| NVIDIA-SMI ...        Driver Version: ...        CUDA Version: ...    |
-|   0  NVIDIA GeForce RTX ...      ...  |   ...MiB /  16376MiB |  ...   |
-```
+**期待する結果**（実行した表示ではなく、表示の構成を言葉で説明したもの。GPU の名前と数値は PC によって変わる）: 表の上の行に、ドライバと CUDA の版が出ます。GPU の行に、GPU の名前と、GPU のメモリの「使っている量 / 全体の量」（単位は MiB）が出ます。
 
 見る場所は2つです。GPU の名前に **RTX** が入っているか、そしてメモリの欄の右の数（全体の量）が **16 GB（およそ 16,000 MiB）以上**か。`nvidia-smi` が見つからない場合は、NVIDIA の GPU が載っていないか、ドライバが入っていません。
 

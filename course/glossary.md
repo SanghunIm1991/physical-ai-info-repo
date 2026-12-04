@@ -10,7 +10,7 @@
 | 開発キット | Jetson の部品に、キャリアボード・電源・SSD などを付けて、すぐ使えるようにした一式。Jetson AGX Thor 開発キットは T5000 を使う | 第4章 |
 | キャリアボード | 元の語: carrier〈運ぶもの〉＋ board〈基板〉。Jetson の部品を差して使う基板。電源・端子・カメラの接続口を持つ | 第4章 |
 | RT コア | 元の語: RT は Ray Tracing〈光線の追跡〉の略。光線が物体に当たって跳ね返る計算を速く行う、NVIDIA の GPU の専用の回路。Isaac Sim に必須 | 第2章・第3章 |
-| GPU のメモリ（VRAM） | 元の語: VRAM は Video Random Access Memory の略。GPU が計算に使うメモリ。Isaac Sim は 16 GB 以上を求める | 第3章 |
+| GPU のメモリ（VRAM） | 元の語: VRAM は Video Random Access Memory の略。GPU が計算に使うメモリ。Isaac Sim は最小の要件として 16 GB 以上を求める | 第3章 |
 | MIG | 元の語: Multi-Instance GPU の略。1つの GPU を、互いに干渉しない複数の区画に分ける仕組み。Thor の T5000 では JetPack 7.2 の時点で技術の試用の扱い | 第4章 |
 | Holoscan Sensor Bridge | カメラなどのセンサーを Ethernet でつなぎ、データを GPU のメモリへ直接送る仕組み | 第4章 |
 | DGX Spark | NVIDIA の Arm の小型の計算機。Arm の計算機で Isaac Sim に対応するのは、確認日の時点でこれだけ | 第3章 |
