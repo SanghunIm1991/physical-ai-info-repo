@@ -22,15 +22,15 @@
 
 ## 一覧
 
-| 項目 | 計算機 | 業界 | 種類 | 状態 | 確認日 |
-|---|---|---|---|---|---|
-| [FANUC の人をよけるロボット](#fanuc-の人をよけるロボット) | Jetson AGX Orin → Jetson T5000 | 製造業 | 事例 | 試験導入 | 2026-12-05 |
-| [Caterpillar の Cat AI Assistant](#caterpillar-の-cat-ai-assistant) | Jetson Thor | 建設業 | 事例 | 試験導入 | 2026-12-05 |
-| [Boston Dynamics の Atlas](#boston-dynamics-の-atlas) | Jetson Thor | ロボットの開発元 | 事例 | 試験導入 | 2026-12-05 |
-| [Agility Robotics の Digit](#agility-robotics-の-digit) | RTX → Jetson AGX Thor → IGX Thor | ロボットの開発元 | 事例 | 試験導入 | 2026-12-05 |
-| [Hexagon の AEON](#hexagon-の-aeon) | Jetson Orin → Jetson Thor・IGX Thor | ロボットの開発元 | 事例 | 試験導入 | 2026-12-05 |
-| [Zipline の配送のドローン](#zipline-の配送のドローン) | Jetson Orin NX | 物流 | 事例 | 実用 | 2026-12-05 |
-| [SandStar の AI の自動販売機](#sandstar-の-ai-の自動販売機) | Jetson Orin NX | 販売業 | 事例 | 実用 | 2026-12-05 |
+| 項目 | 計算機 | 種類 | 状態 | 確認日 |
+|---|---|---|---|---|
+| [FANUC の人をよけるロボット](#fanuc-の人をよけるロボット) | Jetson AGX Orin → Jetson T5000 | 事例 | 試験導入 | 2026-12-05 |
+| [Caterpillar の Cat AI Assistant](#caterpillar-の-cat-ai-assistant) | Jetson Thor | 事例 | 試験導入 | 2026-12-05 |
+| [Boston Dynamics の Atlas](#boston-dynamics-の-atlas) | Jetson Thor | 事例 | 試験導入 | 2026-12-05 |
+| [Agility Robotics の Digit](#agility-robotics-の-digit) | RTX → Jetson AGX Thor → IGX Thor | 事例 | 試験導入 | 2026-12-05 |
+| [Hexagon の AEON](#hexagon-の-aeon) | Jetson Orin → Jetson Thor・IGX Thor | 事例 | 試験導入 | 2026-12-05 |
+| [Zipline の配送のドローン](#zipline-の配送のドローン) | Jetson Orin NX | 事例 | 実用 | 2026-12-05 |
+| [SandStar の AI の自動販売機](#sandstar-の-ai-の自動販売機) | Jetson Orin NX | 事例 | 実用 | 2026-12-05 |
 
 ## Jetson Thor と IGX Thor の事例
 
@@ -56,7 +56,7 @@
 
 ### Boston Dynamics の Atlas
 
-- **概要**: Boston Dynamics が、NVIDIA との協業を広げると発表した（2025-03-18）。電動の人型ロボット Atlas の計算機に Jetson Thor を使い、複数の種類のデータを扱う AI のモデルを、Boston Dynamics の全身の制御器と腕の操作の制御器と組み合わせて動かすという。歩行と器用な手の動きの方策は、Isaac Lab（Isaac Sim と Omniverse の上に作られた学習の枠組み）で学習させている（学習の手法は書かれていない）。Boston Dynamics は Isaac GR00T を早くから使う企業でもあるとしている。両社は、機能安全とセキュリティの作りを含む、計算機の基盤の仕様を一緒に決めているという。
+- **概要**: Boston Dynamics が、NVIDIA との協業を広げると発表した（2025-03-18）。電動の人型ロボット Atlas の計算機に Jetson Thor を使い、複数の種類のデータを扱う AI のモデルを、Boston Dynamics の全身の制御器と腕の操作の制御器と組み合わせて動かすという。歩行と器用な手の動きの方策は、Isaac Lab（発表の時点の説明では、Isaac Sim と Omniverse の上に作られた学習の枠組み）で学習させている（学習の手法は書かれていない）。Boston Dynamics は Isaac GR00T を早くから使う企業でもあるとしている。両社は、機能安全とセキュリティの作りを含む、計算機の基盤の仕様を一緒に決めているという。
 - **一次情報**: [Boston Dynamics の発表（2025-03-18）](https://bostondynamics.com/news/boston-dynamics-expands-collaboration-with-nvidia/)
 - **種類**: 事例
 - **ライセンス**: —
