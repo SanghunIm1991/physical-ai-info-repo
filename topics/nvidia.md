@@ -7,6 +7,7 @@ NVIDIA は、フィジカルAIの開発に使う計算機・ソフトウェア�
   - [Cosmos 3](vlm.md#cosmos-3)（VLM・世界モデルとして使える基盤モデル）と [Isaac GR00T](vlm.md#isaac-gr00t)（人型ロボットなどに向けた VLA）: [`vlm.md`](vlm.md)
   - [Isaac Sim と Isaac Lab](simulator.md#isaac-sim-と-isaac-lab)（シミュレータと学習の枠組み）と [Newton](simulator.md#newton)（物理エンジン。NVIDIA が Google DeepMind・Disney Research とともに始め、現在は Linux Foundation のプロジェクト）: [`simulator.md`](simulator.md)
   - 導入の事例（Foxconn のヒト型ロボットなど）: [`industry.md`](industry.md)
+  - Jetson Thor・IGX Thor・Jetson Orin を載せた事例（FANUC・Hexagon など）: [`jetson-cases.md`](jetson-cases.md)
   - Isaac Lab での開発の詳細（環境の設計・学習・実機への展開）: [`isaac-lab.md`](isaac-lab.md)
   - Cosmos と Isaac GR00T での開発の詳細（構成・追加学習・実機への展開）: [`cosmos.md`](cosmos.md)・[`gr00t.md`](gr00t.md)
 - **見出しの分け方**: 項目は、種類ではなく技術の役割ごとの見出し（全体像・モデル・シミュレーションとデータ・ロボットのソフトウェアと計算機）に並べています。
@@ -38,7 +39,8 @@ NVIDIA は、フィジカルAIの開発に使う計算機・ソフトウェア�
 | [Isaac GR00T のデータ生成の設計図](#isaac-gr00t-のデータ生成の設計図) | 学習用データの生成 | OSS | 研究段階 | 2026-10-18 |
 | [Physical AI データセット](#physical-ai-データセット) | 学習用データ | データセット | 実用 | 2026-10-18 |
 | [Isaac ROS](#isaac-ros) | ロボットの上での実行 | OSS | 実用 | 2026-10-18 |
-| [Jetson Thor](#jetson-thor) | ロボットの上での実行 | 製品 | 実用 | 2026-10-18 |
+| [Jetson Thor](#jetson-thor) | ロボットの上での実行 | 製品 | 実用 | 2026-12-05 |
+| [IGX Thor](#igx-thor) | ロボットの上での実行 | 製品 | 実用 | 2026-12-05 |
 
 ## 全体像
 
@@ -130,10 +132,20 @@ NVIDIA は、フィジカルAIの開発に使う計算機・ソフトウェア�
 
 ### Jetson Thor
 
-- **概要**: ロボットに載せて AI を動かすための、NVIDIA の小型の計算機（Blackwell 世代の GPU を使う）。上位の T5000（メモリ 128 GB、消費電力 40〜130 W）と、下位の T4000（メモリ 64 GB、40〜70 W）の2種類の部品があり、開発用のキット（Jetson AGX Thor Developer Kit）は T5000 を使う。開発元によれば、T5000 は前の世代の Jetson AGX Orin と比べて、AI の計算の性能が最大 7.5 倍、電力あたりの性能が 3.5 倍である。Isaac GR00T・Isaac の各ソフトウェア・センサーのデータを処理する仕組み（Holoscan）を動かす先として位置づけられている。
-- **一次情報**: [開発元の Jetson Thor のページ](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)
+- **概要**: ロボットに載せて AI を動かすための、NVIDIA の小型の計算機（Blackwell 世代の GPU を使う）。上位の T5000（メモリ 128 GB、消費電力 40〜130 W）と、下位の T4000（メモリ 64 GB、40〜70 W）の部品があり、開発用のキット（Jetson AGX Thor Developer Kit）は T5000 を使う。2026-07-15 には、さらに小さな T3000（メモリ 32 GB、FP4 で 865 TFLOPS）と T2000（メモリ 16 GB、FP4 で 400 TFLOPS）が発表された（提供は 2027 年の第1四半期の予定。開発元によれば、T3000 は T5000 のおよそ半分の大きさと電力で、複数の種類のデータを扱う推論では T5000 に近い性能。消費電力の範囲は発表に書かれていない）。開発キットは、JetPack 7.2.1 から T3000 のふるまいを模擬できる。開発元によれば、T5000 は前の世代の Jetson AGX Orin と比べて、AI の計算の性能が最大 7.5 倍、電力あたりの性能が 3.5 倍である。Isaac GR00T・Isaac の各ソフトウェア・センサーのデータを処理する仕組み（Holoscan）を動かす先として位置づけられている。
+- **一次情報**: [開発元の Jetson Thor のページ](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)・[T3000 と T2000 の発表（2026-07-15）](https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai-agent/)
 - **種類**: 製品
 - **ライセンス**: —
-- **状態**: 実用（開発元と販売の協力企業を通じて販売されている）
-- **確認日**: 2026-10-18
+- **状態**: 実用（開発元と販売の協力企業を通じて販売されている。T3000・T2000 は確認日の時点で提供前）
+- **確認日**: 2026-12-05（T3000・T2000 の追記。T5000・T4000 の値は 2026-10-18 に確かめ、教材の第4章で 2026-12-04 に確かめ直した）
+- **情報源**: 一次
+
+### IGX Thor
+
+- **概要**: Jetson Thor と互換の、産業・医療向けの NVIDIA の計算機（2025-10-28 発表）。開発元によれば、IGX T5000 の部品は Jetson T5000 と端子の並び・大きさ・機能が互換で、ソフトウェアの版も共通にし、メモリの誤りを直す仕組み（ECC）を有効にしても同じ性能が出る。Jetson Thor との違いとして、安全のための処理とそうでない処理をハードウェアで分ける、独立した安全用の処理装置（Functional Safety Island）、産業向けの部品・広い温度の範囲・振動への耐性、最長 10 年の製品の供給とソフトウェアの保守を挙げている。機能安全の規格（ISO 26262・IEC 61508）に沿う（comply）としている（これを使った製品が認証を得ることとは別）。NVIDIA の安全の仕組み（Halos）の要素を組み込む。部品の IGX T5000 と、別の GPU を足した IGX T7000 の基板のキット、開発キットがある。
+- **一次情報**: [IGX Thor の発表（2025-10-28）](https://blogs.nvidia.com/blog/igx-thor-processor-physical-ai-industrial-medical-edge)・[IGX Thor の技術記事（2026-03-23）](https://developer.nvidia.com/blog/nvidia-igx-thor-powers-industrial-medical-and-robotics-edge-ai-applications/)
+- **種類**: 製品
+- **ライセンス**: —
+- **状態**: 実用（技術記事に、開発キットを販売の協力企業から買えると書かれている）
+- **確認日**: 2026-12-05
 - **情報源**: 一次

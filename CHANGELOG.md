@@ -4,6 +4,9 @@
 
 ## 2026-12-05
 
+- `topics/jetson-cases.md` を追加（Jetson の活用事例。Jetson Thor・IGX Thor の事例5項目〈FANUC の人をよけるロボット、Caterpillar の Cat AI Assistant、Boston Dynamics の Atlas、Agility Robotics の Digit、Hexagon の AEON〉と、Jetson Orin の事例2項目〈Zipline の配送のドローン、SandStar の AI の自動販売機〉。名前だけが挙がっている企業は一覧の外にまとめた）
+- `topics/nvidia.md` に IGX Thor の項目を追加し、Jetson Thor の項目に、2026-07-15 に発表された T3000・T2000 を追記した
+- 教材に第7章「Jetson の活用事例」を追加し、図を1つ追加（`img/course_jetson_cases.svg`）。第4章に T3000・T2000 を追記し、第6章の結びから第7章へ案内した。用語集に Jetson Orin・IGX Thor・Yocto・模倣学習・機能安全を足した
 - `topics/isaac-lab.md` の全項目を確かめ直した（Isaac Lab 3.0.0 が 2026-10-20 に正式に公開されたことを反映し、Isaac Lab 3.0 の状態を「実用」に変更。版の選び方の表と選び方の軸、互換性のない変更、RSL-RL〈6.0.0〉・skrl〈2.1.2〉・Isaac Lab-Arena〈0.4〉・LEAPP と Isaac ROS Deploy の状態を更新。公式の文書の URL を、文書のサイトから無くなった `release/3.0.0` の版と、次の版の開発中になった `main` の版から、版を固定した `v3.0.0`・`v2.3.2` に差し替えた。アクチュエータのモデル・模倣学習の数値・歯車の挿入の教訓の記述を、出典どおりに直した）
 - `topics/simulator.md` の Isaac Sim と Isaac Lab の状態を、Isaac Lab 3.0.0 の公開に合わせて直した
 - 教材の第3章の `nvidia-smi` の期待する結果を、表示の例から文章の説明に直した。用語集・第5章の LEAPP の URL・第6章の出典の書き方・第2章の `topics/isaac-lab.md` の時点の注記を直した

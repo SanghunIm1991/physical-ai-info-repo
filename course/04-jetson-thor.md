@@ -5,7 +5,7 @@
 Jetson Thor は、ロボットに載せて AI を動かすための、NVIDIA の計算機です。この章では、Thor がどんな計算機なのか、その上で動く土台のソフトウェア（JetPack）が何を含むのか、届いた開発キットをどう準備するのか、電力と性能をどう管理するのかを説明します。第5章でツールを選び、第6章でワークフローを組むための土台の章です。
 
 - 前提: [第1章](01-overview.md)（ロボットの上での実行の役割）
-- 確認日: 2026-12-04。確認日の時点で、Jetson AGX Thor 開発キットの最新の JetPack は 7.2.1（Jetson Linux 39.2.1）です。版の表（3節）は、版の表が公開されている JetPack 7.2 のものです。
+- 確認日: 2026-12-04（1節の T3000・T2000 の段落は 2026-12-05）。確認日の時点で、Jetson AGX Thor 開発キットの最新の JetPack は 7.2.1（Jetson Linux 39.2.1）です。版の表（3節）は、版の表が公開されている JetPack 7.2 のものです。
 - 期待する結果の出どころ: この章のコマンドの「期待する結果」は、公式の文書の記述から想定したもので、実際に動かした表示ではありません。
 
 ## 0. 学習目標
@@ -34,6 +34,8 @@ Jetson Thor は、**部品（モジュール）**として売られる計算機�
 | 開発キット | あり（T5000 を使う） | — |
 
 T4000 は、T5000 と同じ大きさで、端子の並びも互換です。同じキャリアボードに、どちらの部品も載せられる作りです。
+
+さらに 2026-07-15 には、より小さな部品 T3000（メモリ 32 GB、FP4 で 865 TFLOPS）と T2000（メモリ 16 GB、FP4 で 400 TFLOPS）が発表されました。提供は 2027 年の第1四半期の予定で、確認日の時点ではまだ買えません。開発元によれば、T3000 は T5000 のおよそ半分の大きさと電力で、複数の種類のデータを扱う推論では T5000 に近い性能が出るとしています（消費電力の範囲は発表に書かれていません）。開発キットは、JetPack 7.2.1 から、T3000 のふるまいを模擬できます。部品の大きさをどう選ぶかの事例は、第7章の5節の4にあります。
 
 表の「TFLOPS」は、1 秒あたりに行える浮動小数点の計算の回数（兆の単位）で、計算の性能の目安です。「FP4」は、数値を 4 ビットで表す計算の形式です。数値を短いビット数で表すほど、同じ回路で多くの計算ができ、メモリも少なくて済みますが、精度は下がります。Thor の GPU は、FP4 と FP8（8 ビット）を切り替えながら計算する仕組み（Transformer Engine）を持ちます。性能の数字は、表す形式（FP4・FP8・FP16）と、行列に 0 が多いことを生かす計算（疎）かどうかで大きく変わるので、比べるときは同じ条件の数字どうしで比べます。
 
@@ -183,7 +185,7 @@ Thor のメモリは 128 GB（T5000）と大きく、開発元は大きな言語
 
 ## 6. まとめ
 
-- Jetson Thor は部品（T5000・T4000）として売られ、開発には T5000 を使う開発キットを使う。T5000 はメモリ 128 GB、消費電力 40〜130 W。
+- Jetson Thor は部品（T5000・T4000）として売られ、開発には T5000 を使う開発キットを使う。T5000 はメモリ 128 GB、消費電力 40〜130 W。より小さな T3000・T2000 が 2027 年の第1四半期に出る予定。
 - JetPack は、Jetson Linux（Ubuntu 24.04）と CUDA・TensorRT などの計算の部品をまとめた土台。Isaac ROS などの SDK と自分のアプリはその上に載る。JetPack 7 で SBSA の構成に変わり、古い資料の手順は使えないことが多い。
 - 開発キットは、USB メモリから NVMe に入れ、`sudo apt install nvidia-jetpack` で部品を入れ、Docker を整える。Ubuntu の `nvidia-cuda-toolkit` は入れない。
 - 電力のモードは `nvpmodel`、最大のクロックは `jetson_clocks`、使用状況は `tegrastats`。速さを比べるときは、電力のモードをそろえる。
@@ -196,6 +198,7 @@ Thor のメモリは 128 GB（T5000）と大きく、開発元は大きな言語
 
 - Thor の仕様・特徴: [Jetson Thor の発表の技術記事（2025-08-25）](https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/)
 - T4000 との比べ: [T4000 と JetPack 7.1 の技術記事（2026-01-05）](https://developer.nvidia.com/blog/accelerate-ai-inference-for-edge-and-robotics-with-nvidia-jetson-t4000-and-nvidia-jetpack-7-1/)
+- T3000・T2000: [新しい Jetson Thor の部品の発表（2026-07-15）](https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai-agent/)（確認日 2026-12-05）
 - JetPack 7.2 の新機能（MIG・Orin への土台の拡大）: [JetPack 7.2 の技術記事（2026-06-01）](https://developer.nvidia.com/blog/deploy-agentic-ready-ai-at-the-edge-with-memory-efficiency-in-nvidia-jetpack-7-2/)
 - JetPack 7.2 の版の表: [JetPack 7.2 の配布のページ](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2)
 - SBSA のインストーラ: [JetPack の主なページ](https://developer.nvidia.com/embedded/jetpack)
