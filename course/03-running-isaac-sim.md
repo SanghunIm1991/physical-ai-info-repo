@@ -57,7 +57,7 @@ nvidia-smi
 
 見る場所は2つです。GPU の名前に **RTX** が入っているか、そしてメモリの欄の右の数（全体の量）が **16 GB（およそ 16,000 MiB）以上**か。`nvidia-smi` が見つからない場合は、NVIDIA の GPU が載っていないか、ドライバが入っていません。
 
-要件に届いていそうなら、Isaac Sim に同梱されている、互換性を確かめる小さなアプリ（Isaac Sim Compatibility Checker）で、より詳しく確かめられます。
+要件に届いていそうなら、Isaac Sim に同梱されている、互換性を確かめる小さなアプリ（Isaac Sim Compatibility Checker）で、より詳しく確かめられます（動かし方と、調べる項目は第4章の3-4節）。
 
 ## 3. 手元で動かせないときの4つの道筋
 
@@ -133,7 +133,7 @@ docker pull nvcr.io/nvidia/isaac-sim:6.2.0
 - 手元で動かせないときの道筋は、A. Isaac Launchable（ブラウザだけ）、B. クラウドの GPU の計算機、C. 別の計算機、D. Isaac Sim を使わない学習（Isaac Lab＋Newton など）。料金は提供する会社のページで確かめる。
 - ストリーミングには認証も暗号化も無い。通信口は自分の IP アドレスからだけ開ける。
 
-次は [第4章 Jetson Thor の基礎](04-jetson-thor.md) です。
+次は [第4章 Isaac Sim を始める](04-starting-isaac-sim.md) です。手元で Isaac Sim を動かさない人も、6節の画面の見方から先は、読み物として Isaac Sim で何ができるかをつかむのに使えます。Thor へ進む場合は [第5章 Jetson Thor の基礎](05-jetson-thor.md) です。
 
 ## 出典
 
