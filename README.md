@@ -13,7 +13,7 @@
 
 ## 教材: Jetson Thor と Isaac Sim でのフィジカルAI開発
 
-**[教材の入口（`course/`）](course/README.md)** — 入門書の次に読む、章立ての教材です。開発の全体像、Isaac Sim の仕組みと手元で動かせないときの道筋、Jetson Thor の基礎、ツールの選び方、Jetson Thor を使った開発のワークフロー、Jetson の活用事例の読み解きを、このリポジトリの中だけで読み通せるように説明します（全7章と用語集。確認日 2026-12-04、第7章と第4章の T3000・T2000 の段落は 2026-12-05）。
+**[教材の入口（`course/`）](course/README.md)** — 入門書の次に読む、章立ての教材です。開発の全体像、Isaac Sim の仕組みと手元で動かせないときの道筋、Jetson Thor の基礎、ツールの選び方、Jetson Thor を使った開発のワークフロー、Jetson の活用事例の読み解き、LLM などの頭脳をロボットの上と通信の先のどこに置くかの決め方を、このリポジトリの中だけで読み通せるように説明します（全8章と用語集。確認日 2026-12-04、第7章と第4章の T3000・T2000 の段落は 2026-12-05、第8章は 2026-12-06）。
 
 ## 構成
 
@@ -30,6 +30,7 @@
 | [`topics/cosmos.md`](topics/cosmos.md) | NVIDIA Cosmos を使ったフィジカルAIの開発（エンジニア向け。モデルの構成・動かし方・追加学習・ロボットでの使い方の要点） | 5項目 |
 | [`topics/gr00t.md`](topics/gr00t.md) | Isaac GR00T を使ったフィジカルAIの開発（エンジニア向け。データの形式・追加学習・推論と実機への展開の要点） | 3項目 |
 | [`topics/jetson-cases.md`](topics/jetson-cases.md) | Jetson の活用事例（Jetson Thor・IGX Thor を中心に、Jetson Orin を補足。何を載せて動かし、どの道具で作ったか） | 7項目 |
+| [`topics/edge-cloud.md`](topics/edge-cloud.md) | ロボットの頭脳の置き場所（ロボットの上の計算機の大きさ・電力・速さ、頭脳の分け方、外で動かす仕組みと遅れへの対処、通信の規格と無線の注意点） | 11項目 |
 | [`topics/archive/vlm.md`](topics/archive/vlm.md) | 古くなった項目（開発の停止、後継の登場など）の移し先（VLM） | 1項目 |
 | [`CHANGELOG.md`](CHANGELOG.md) | 更新履歴 | — |
 | [`templates/item.md`](templates/item.md) | 1項目の書式 | — |
@@ -37,7 +38,7 @@
 
 ## 各項目の読み方
 
-テーマのファイルは、先頭に一覧表があり、その後に種類ごとの見出しで項目が並びます（`topics/industry.md` は業界ごと、`topics/nvidia.md` は技術の役割ごと、`topics/jetson-cases.md` は計算機ごとの見出しです）。各項目には次をそろえます。
+テーマのファイルは、先頭に一覧表があり、その後に種類ごとの見出しで項目が並びます（`topics/industry.md` は業界ごと、`topics/nvidia.md` は技術の役割ごと、`topics/jetson-cases.md` は計算機ごと、`topics/edge-cloud.md` は観点ごとの見出しです）。各項目には次をそろえます。
 
 | 欄 | 意味 |
 |---|---|

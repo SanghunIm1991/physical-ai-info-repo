@@ -2,6 +2,11 @@
 
 追加・見直し・アーカイブへの移動を、新しいものを上にして記録します。日付は YYYY-MM-DD です。
 
+## 2026-12-06
+
+- `topics/edge-cloud.md` を追加（ロボットの頭脳の置き場所。ロボットの上の計算機3項目〈Jetson の大きさと消費電力、Jetson の生成 AI の速さの表、TensorRT Edge-LLM の性能の表〉、頭脳の分け方2項目〈Figure の Helix、Gemini Robotics On-Device〉、外で動かす仕組みと遅れへの対処2項目〈openpi の遠隔の推論、Real-Time Chunking〉、通信4項目〈ITU-R の 5G の最低要件、ローカル5G の概要、Wi-Fi CERTIFIED 7、ROS 2 の DDS の調整（無線）〉）
+- 教材に第8章「頭脳をどこに置くか」を追加し、図を1つ追加（`img/course_edge_cloud.svg`）。第7章の結びから第8章へ案内し、用語集に「頭脳の置き場所と通信」の節（17語）を足した
+
 ## 2026-12-05
 
 - `topics/jetson-cases.md` を追加（Jetson の活用事例。Jetson Thor・IGX Thor の事例5項目〈FANUC の人をよけるロボット、Caterpillar の Cat AI Assistant、Boston Dynamics の Atlas、Agility Robotics の Digit、Hexagon の AEON〉と、Jetson Orin の事例2項目〈Zipline の配送のドローン、SandStar の AI の自動販売機〉。名前だけが挙がっている企業は一覧の外にまとめた）
