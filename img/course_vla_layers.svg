@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 555" width="1040" height="555" font-family="'Noto Sans JP','Yu Gothic UI','Yu Gothic','Meiryo',sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker></defs>
+<rect x="0" y="0" width="1040" height="555" fill="#ffffff"/>
+<line x1="190" y1="100.0" x2="250" y2="100.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="190" y1="240.0" x2="250" y2="240.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="190" y1="380.0" x2="250" y2="380.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="460" y1="100.0" x2="520" y2="100.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="460" y1="240.0" x2="520" y2="240.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="460" y1="380.0" x2="520" y2="380.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="720" y1="100.0" x2="790" y2="100.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="720" y1="380.0" x2="790" y2="380.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="20" y="40" width="170" height="120" rx="6" fill="#f4fbf8" stroke="#00995c" stroke-width="1.6"/>
+<rect x="20" y="180" width="170" height="120" rx="6" fill="#f4fbf8" stroke="#00995c" stroke-width="1.6"/>
+<rect x="20" y="320" width="170" height="120" rx="6" fill="#ffffff" stroke="#444444" stroke-width="1.4"/>
+<rect x="250" y="40" width="210" height="120" rx="6" fill="#fff3e6" stroke="#c25e00" stroke-width="1.6"/>
+<rect x="250" y="180" width="210" height="120" rx="6" fill="#fff3e6" stroke="#c25e00" stroke-width="1.6"/>
+<rect x="250" y="320" width="210" height="120" rx="6" fill="#eef6fc" stroke="#0066cc" stroke-width="1.6"/>
+<rect x="520" y="40" width="200" height="400" rx="6" fill="#eef6fc" stroke="#0066cc" stroke-width="1.6"/>
+<rect x="790" y="40" width="230" height="120" rx="6" fill="#eef6fc" stroke="#0066cc" stroke-width="1.6"/>
+<rect x="790" y="320" width="230" height="120" rx="6" fill="#fff3e6" stroke="#c25e00" stroke-width="1.6"/>
+<rect x="20" y="510" width="22" height="22" rx="6" fill="#f4fbf8" stroke="#00995c" stroke-width="1.6"/>
+<rect x="230" y="510" width="22" height="22" rx="6" fill="#ffffff" stroke="#444444" stroke-width="1.4"/>
+<rect x="400" y="510" width="22" height="22" rx="6" fill="#eef6fc" stroke="#0066cc" stroke-width="1.6"/>
+<rect x="680" y="510" width="22" height="22" rx="6" fill="#fff3e6" stroke="#c25e00" stroke-width="1.6"/>
+<text x="105.0" y="90.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b3a26">カメラの画像</text>
+<text x="105.0" y="104.5" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">例: 224×224 の画素</text>
+<text x="105.0" y="119.0" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">× 色の 3 つ</text>
+<text x="105.0" y="222.75" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b3a26">ロボットの状態</text>
+<text x="105.0" y="237.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">例: 関節 6 つと</text>
+<text x="105.0" y="251.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">グリッパー 1 つで</text>
+<text x="105.0" y="266.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">7 個の数</text>
+<text x="105.0" y="377.25" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">言葉の指示</text>
+<text x="105.0" y="391.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">トークンの番号の列</text>
+<text x="355.0" y="68.25" font-size="13" font-weight="bold" text-anchor="middle" fill="#4a2400">画像の入口（射影の層を足す）</text>
+<text x="355.0" y="82.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">視覚の符号化器（画像で</text>
+<text x="355.0" y="97.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">事前学習済み）＋射影の層</text>
+<text x="355.0" y="111.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">（足す）</text>
+<text x="355.0" y="126.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">画像 1 枚 → 幅 d の</text>
+<text x="355.0" y="140.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">ベクトル 数十〜数百本</text>
+<text x="355.0" y="222.75" font-size="13" font-weight="bold" text-anchor="middle" fill="#4a2400">状態の入口の層（足す）</text>
+<text x="355.0" y="237.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">線形の層・MLP</text>
+<text x="355.0" y="251.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">状態 → 幅 d の</text>
+<text x="355.0" y="266.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">ベクトル（例: 1 本）</text>
+<text x="355.0" y="362.75" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2a4a">言葉の入口の層（元から）</text>
+<text x="355.0" y="377.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">埋め込みの表</text>
+<text x="355.0" y="391.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">トークン 1 つ → 幅 d の</text>
+<text x="355.0" y="406.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">ベクトル 1 本</text>
+<text x="620.0" y="179.25" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2a4a">LLM の本体（元から）</text>
+<text x="620.0" y="193.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">幅 d のベクトルの列を</text>
+<text x="620.0" y="208.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">受け取り、同じ幅の</text>
+<text x="620.0" y="222.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">列を返す</text>
+<text x="620.0" y="237.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">決まっているのは</text>
+<text x="620.0" y="251.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">幅 d だけで、列の</text>
+<text x="620.0" y="266.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">長さは入力ごとに</text>
+<text x="620.0" y="280.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">変えられる</text>
+<text x="620.0" y="295.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">例: Llama の 7B は</text>
+<text x="620.0" y="309.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">d ＝ 4096（2節の1）</text>
+<text x="905.0" y="82.75" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2a4a">方法 A: 出力の層（元から）</text>
+<text x="905.0" y="97.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">辞書の 256 のトークンを</text>
+<text x="905.0" y="111.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">動作の番号に使う。</text>
+<text x="905.0" y="126.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">7 次元なら 7 回出す</text>
+<text x="905.0" y="355.5" font-size="13" font-weight="bold" text-anchor="middle" fill="#4a2400">方法 B: 動作の頭部（足す）</text>
+<text x="905.0" y="370.0" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">最後の層が、動作の次元の</text>
+<text x="905.0" y="384.5" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">数だけ値を出す。ロボット</text>
+<text x="905.0" y="399.0" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">との差は 0 で埋めるか、</text>
+<text x="905.0" y="413.5" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">機体ごとの層で吸収する</text>
+<text x="50" y="526" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">ロボットから来る値</text>
+<text x="260" y="526" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">人の指示</text>
+<text x="430" y="526" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">事前学習済み（元からある）</text>
+<text x="710" y="526" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">新しく足して学習する</text>
+</svg>
