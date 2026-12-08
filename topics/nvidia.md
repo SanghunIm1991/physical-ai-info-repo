@@ -23,6 +23,7 @@ NVIDIA は、フィジカルAIの開発に使う計算機・ソフトウェア�
 | シミュレーションと学習用データの生成 | Omniverse と Cosmos を動かすサーバー（RTX PRO Server） | [Omniverse と OpenUSD](#omniverse-と-openusd)、[PhysX](#physx)、[Isaac Sim と Isaac Lab](simulator.md#isaac-sim-と-isaac-lab)、[Newton](simulator.md#newton)、[AlpaSim](#alpasim)、[Isaac GR00T のデータ生成の設計図](#isaac-gr00t-のデータ生成の設計図)、[Physical AI データセット](#physical-ai-データセット) |
 | ロボットの上での実行 | Jetson Thor | [Jetson Thor](#jetson-thor)、[Isaac ROS](#isaac-ros) |
 
+- **DGX Spark の位置**: [DGX Spark](#dgx-spark) は、学習とシミュレーションを1人の開発者の机の上で小さく試す計算機で、上の表のどの行にも当てはまらない（このリポジトリの整理）。
 - **流れの例（人型ロボット）**: 各項目の一次情報をもとに、このリポジトリがまとめた例です（データの生成の部分は [GR00T-Mimic の開発元の解説](https://developer.nvidia.com/blog/building-a-synthetic-motion-generation-pipeline-for-humanoid-robot-learning) による）。人の操作の記録を、GR00T-Mimic で数を増やし、Cosmos で見た目を多様にする → そのデータで、Isaac Lab で方策を学習させる、または Isaac GR00T を追加学習する → Isaac Sim で試す → Jetson Thor の上で、Isaac ROS などと組み合わせて動かす。
 - **NVIDIA の技術で閉じているわけではない。** 例えば Isaac GR00T の追加学習のデータは、LeRobot（Hugging Face のロボット学習の枠組み）の形式を拡張したものを使い（[Isaac GR00T の公式リポジトリ](https://github.com/NVIDIA/Isaac-GR00T)の README の表記）、Isaac ROS は ROS 2 の上で動きます。一方、GPU で計算する部分の多くは NVIDIA の GPU を前提にしています。
 - **ライセンスは技術ごとに違う。** コードは Apache-2.0 などのオープンソースのライセンスが多い一方、モデルの重みとデータは NVIDIA の独自の条件（NVIDIA Open Model License、NVIDIA の自動運転のデータセットの利用許諾など）や OpenMDW-1.1 のものがあります。使う前に各項目の一次情報で確かめてください。
@@ -154,7 +155,7 @@ NVIDIA は、フィジカルAIの開発に使う計算機・ソフトウェア�
 ### DGX Spark
 
 - **概要**: 開発者の机の上に置く、NVIDIA の小型の AI の計算機（150 mm × 150 mm × 50.5 mm、1.2 kg）。GB10 という1つのチップに、Arm の CPU（20 コア）と Blackwell 世代の GPU（第5世代の Tensor コアと第4世代の RT コアを持つ）を載せ、128 GB のメモリ（LPDDR5x、273 GB/s）を CPU と GPU で共有する（64 GB の構成も協力企業から出る）。開発元によれば、AI の計算の性能は FP4・疎な行列で最大 1 PFLOP、1台で 2,000 億パラメータまでのモデルの推論と 700 億パラメータまでの追加学習ができ、ConnectX-7 の通信口で最大4台をつなげる。OS は Ubuntu を土台にした DGX OS で、確認日の時点の版は 7.6.0（CUDA 13.0.3）。Isaac Sim の要件で、Arm の計算機として対応するのはこれだけで、Isaac Lab 3.0.0 も Linux の aarch64 として対応する（一部の機能は、DGX Spark では今のところ対応も検証もされていない）。開発元は、Isaac Sim と Isaac Lab を入れる手順などを含む手引き集（DGX Spark Playbooks）を公開している（一覧にある Isaac GR00T の追加学習の手引きは、確認日の時点で対応の計算機に DGX Station だけを挙げている）。
-- **一次情報**: [DGX Spark の製品のページ](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)・[DGX Spark の利用の手引き（ハードウェアの概要）](https://docs.nvidia.com/dgx/dgx-spark/hardware.html)・[DGX Spark のリリースノート](https://docs.nvidia.com/dgx/dgx-spark/release-notes.html)・[DGX Spark Playbooks の公式リポジトリ](https://github.com/NVIDIA/dgx-spark-playbooks)
+- **一次情報**: [DGX Spark の製品のページ](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)・[DGX Spark の利用の手引き（ハードウェアの概要）](https://docs.nvidia.com/dgx/dgx-spark/hardware.html)・[DGX Spark のリリースノート](https://docs.nvidia.com/dgx/dgx-spark/release-notes.html)・[DGX Spark Playbooks の公式リポジトリ](https://github.com/NVIDIA/dgx-spark-playbooks)・[Isaac Sim 6.2.0 の要件のページ](https://docs.isaacsim.omniverse.nvidia.com/6.2.0/installation/requirements.html)（DGX Spark の部分は 2026-12-04 に原文で確認）・[Isaac Lab 3.0.0 の導入の文書](https://isaac-sim.github.io/IsaacLab/v3.0.0/source/isaaclab/installation.html)・[Isaac GR00T の追加学習の手引き（概要）](https://build.nvidia.com/playbooks/gr00t/overview)
 - **種類**: 製品
 - **ライセンス**: —（手引き集のリポジトリは Apache-2.0）
 - **状態**: 実用（開発元が製品として販売している）
