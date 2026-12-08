@@ -11,7 +11,7 @@ NVIDIA は、フィジカルAIの開発に使う計算機・ソフトウェア�
   - Isaac Lab での開発の詳細（環境の設計・学習・実機への展開）: [`isaac-lab.md`](isaac-lab.md)
   - Cosmos と Isaac GR00T での開発の詳細（構成・追加学習・実機への展開）: [`cosmos.md`](cosmos.md)・[`gr00t.md`](gr00t.md)
 - **見出しの分け方**: 項目は、種類ではなく技術の役割ごとの見出し（全体像・モデル・シミュレーションとデータ・ロボットのソフトウェアと計算機）に並べています。
-- **今回は載せていないもの**: 学習用の計算機（DGX）そのもの、センサーのデータを処理する基盤（Holoscan。[Jetson Thor](#jetson-thor) の項目で、そこで動かすソフトウェアとして触れるだけにした）、工場・都市の映像解析向けの基盤（Metropolis）、自動運転の車載の計算機と認証のための基盤（DRIVE）。フィジカルAIの開発の入口からは一段遠いと判断しました。
+- **今回は載せていないもの**: 学習用の計算機（DGX）そのもの（ただし、机の上に置く開発者向けの [DGX Spark](#dgx-spark) は載せる。Arm の計算機で Isaac Sim が対応する唯一のもので、ロボットの開発の入口にかかわるため。2026-12-08 に管理者が決めた）、センサーのデータを処理する基盤（Holoscan。[Jetson Thor](#jetson-thor) の項目で、そこで動かすソフトウェアとして触れるだけにした）、工場・都市の映像解析向けの基盤（Metropolis）、自動運転の車載の計算機と認証のための基盤（DRIVE）。フィジカルAIの開発の入口からは一段遠いと判断しました。
 
 ## 3つの計算機と各技術の位置づけ
 
@@ -41,6 +41,7 @@ NVIDIA は、フィジカルAIの開発に使う計算機・ソフトウェア�
 | [Isaac ROS](#isaac-ros) | ロボットの上での実行 | OSS | 実用 | 2026-10-18 |
 | [Jetson Thor](#jetson-thor) | ロボットの上での実行 | 製品 | 実用 | 2026-12-05 |
 | [IGX Thor](#igx-thor) | ロボットの上での実行 | 製品 | 実用 | 2026-12-05 |
+| [DGX Spark](#dgx-spark) | 開発者の机の上の計算機 | 製品 | 実用 | 2026-12-08 |
 
 ## 全体像
 
@@ -148,4 +149,14 @@ NVIDIA は、フィジカルAIの開発に使う計算機・ソフトウェア�
 - **ライセンス**: —
 - **状態**: 実用（技術記事に、開発キットを販売の協力企業から買えると書かれている）
 - **確認日**: 2026-12-05
+- **情報源**: 一次
+
+### DGX Spark
+
+- **概要**: 開発者の机の上に置く、NVIDIA の小型の AI の計算機（150 mm × 150 mm × 50.5 mm、1.2 kg）。GB10 という1つのチップに、Arm の CPU（20 コア）と Blackwell 世代の GPU（第5世代の Tensor コアと第4世代の RT コアを持つ）を載せ、128 GB のメモリ（LPDDR5x、273 GB/s）を CPU と GPU で共有する（64 GB の構成も協力企業から出る）。開発元によれば、AI の計算の性能は FP4・疎な行列で最大 1 PFLOP、1台で 2,000 億パラメータまでのモデルの推論と 700 億パラメータまでの追加学習ができ、ConnectX-7 の通信口で最大4台をつなげる。OS は Ubuntu を土台にした DGX OS で、確認日の時点の版は 7.6.0（CUDA 13.0.3）。Isaac Sim の要件で、Arm の計算機として対応するのはこれだけで、Isaac Lab 3.0.0 も Linux の aarch64 として対応する（一部の機能は、DGX Spark では今のところ対応も検証もされていない）。開発元は、Isaac Sim と Isaac Lab を入れる手順などを含む手引き集（DGX Spark Playbooks）を公開している（一覧にある Isaac GR00T の追加学習の手引きは、確認日の時点で対応の計算機に DGX Station だけを挙げている）。
+- **一次情報**: [DGX Spark の製品のページ](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)・[DGX Spark の利用の手引き（ハードウェアの概要）](https://docs.nvidia.com/dgx/dgx-spark/hardware.html)・[DGX Spark のリリースノート](https://docs.nvidia.com/dgx/dgx-spark/release-notes.html)・[DGX Spark Playbooks の公式リポジトリ](https://github.com/NVIDIA/dgx-spark-playbooks)
+- **種類**: 製品
+- **ライセンス**: —（手引き集のリポジトリは Apache-2.0）
+- **状態**: 実用（開発元が製品として販売している）
+- **確認日**: 2026-12-08
 - **情報源**: 一次

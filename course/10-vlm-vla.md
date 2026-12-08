@@ -421,7 +421,7 @@ VLA を自分のロボットで動かして失敗するとき、モデルの性�
 - Isaac Lab と Isaac Sim は、層を足す作業はせず、ロボットのつなぎ口を決め、データを集め、学習したモデルを試す。Isaac Lab では行動の次元が行動の項の合計で決まり、Isaac Lab-Arena はモデルの関節と環境の関節を名前で対応させ、Isaac Sim は IO 記述子でつなぎ口を受け取り、Isaac Sim の ROS 2 の手引きでは、制御しない関節に `nan` を入れる。
 - 学習と動かすときで、カメラ・関節の並び・扱わない関節の扱い・単位と校正・正規化の統計・動作の表し方・周期・指示の言い方をそろえる。
 
-これで教材の本文は終わりです。用語は [用語集](glossary.md) で確かめられます。新しいモデルの情報は、[`topics/vlm.md`](../topics/vlm.md) と [`topics/gr00t.md`](../topics/gr00t.md) で、Isaac Lab の道具の情報は [`topics/isaac-lab.md`](../topics/isaac-lab.md) で追いかけてください。
+次は [第11章 DGX Spark](11-dgx-spark.md) です。Isaac GR00T や Isaac Sim・Isaac Lab を、机の上で動かす計算機の性能と使い方を見ます。用語は [用語集](glossary.md) で確かめられます。新しいモデルの情報は、[`topics/vlm.md`](../topics/vlm.md) と [`topics/gr00t.md`](../topics/gr00t.md) で、Isaac Lab の道具の情報は [`topics/isaac-lab.md`](../topics/isaac-lab.md) で追いかけてください。
 
 ## 出典
 

@@ -15,8 +15,11 @@
 | GPU のメモリ（VRAM） | 元の語: VRAM は Video Random Access Memory の略。GPU が計算に使うメモリ。Isaac Sim は最小の要件として 16 GB 以上を求める | 第3章 |
 | MIG | 元の語: Multi-Instance GPU の略。1つの GPU を、互いに干渉しない複数の区画に分ける仕組み。Thor の T5000 では JetPack 7.2 の時点で技術の試用の扱い | 第5章 |
 | Holoscan Sensor Bridge | カメラなどのセンサーを Ethernet でつなぎ、データを GPU のメモリへ直接送る仕組み | 第5章 |
-| DGX Spark | NVIDIA の Arm の小型の計算機。Arm の計算機で Isaac Sim に対応するのは、確認日の時点でこれだけ | 第3章 |
+| DGX Spark | 元の語: Spark〈火花〉。開発者の机の上に置く、NVIDIA の Arm の小型の AI の計算機。CPU と GPU が 128 GB のメモリを共有する。Arm の計算機で Isaac Sim に対応するのは、確認日の時点でこれだけ | 第3章・第11章 |
 | NVMe | 元の語: Non-Volatile Memory Express の略。高速な SSD をつなぐ規格。Thor の開発キットは NVMe の SSD に OS を入れる | 第5章 |
+| GB10 | DGX Spark の中心のチップ。Arm の CPU（20 コア）と Blackwell 世代の GPU を1つに載せる | 第11章 |
+| 統合メモリ | 元の語: unified memory〈1つにまとめたメモリ〉。CPU と GPU が別々のメモリを持たず、1つのメモリを共有する作り。DGX Spark は 128 GB | 第11章 |
+| aarch64 | 64 ビットの Arm の CPU の命令の形。arm64 とも書く。ふつうの PC（x86_64）向けのソフトウェアは、そのままでは動かない。DGX Spark と Jetson がこれに当たる | 第3章・第11章 |
 
 ## 数値の形式と性能
 
@@ -26,6 +29,8 @@
 | TFLOPS | 元の語: tera floating-point operations per second〈1 秒あたりの浮動小数点の計算の回数。tera は「兆」〉の略。計算の性能の目安。数値の形式によって値が変わる | 第5章 |
 | 量子化 | 元の語: quantization〈連続の量を、とびとびの値で表すこと〉。モデルの数値を短いビット数で表して、速くし、メモリを減らす手法 | 第6章 |
 | NVFP4 | NVIDIA の 4 ビットの浮動小数点の形式。Thor の GPU が対応する | 第6章 |
+| PFLOP | 元の語: peta floating-point operations〈peta は「千兆」〉。1 PFLOP（1 秒あたり）は 1,000 TFLOPS | 第11章 |
+| メモリの帯域 | 元の語: bandwidth〈帯の幅〉。メモリから 1 秒あたりに読み書きできるデータの量（GB/s）。LLM の生成の速さの上限を決めやすい | 第11章 |
 
 ## ソフトウェアの土台
 
@@ -45,6 +50,10 @@
 | NVIDIA Container Toolkit | コンテナから GPU を使えるようにする道具 | 第3章・第5章 |
 | NGC | NVIDIA の、コンテナやモデルの配布の場所 | 第3章・第5章 |
 | `nvpmodel`・`jetson_clocks`・`tegrastats` | Jetson の電力のモードを選ぶ道具、クロックを最大に固定する道具、使用状況と電力を表示する道具 | 第5章 |
+| DGX OS | NVIDIA の DGX の計算機の OS。Ubuntu を土台にし、NVIDIA の機器のドライバと設定を入れたもの | 第11章 |
+| NVIDIA Sync | 手元の PC（Windows・macOS・Ubuntu）から DGX Spark への SSH の接続と通信口の転送を管理し、DGX Spark の上の開発の道具を開く道具 | 第11章 |
+| DGX Dashboard | DGX Spark に入っている管理の画面。状態の表示・更新の適用・JupyterLab の起動ができる | 第11章 |
+| DGX Spark Playbooks | 元の語: playbook〈作戦の手順書〉。DGX Spark で AI の作業を始めるための、NVIDIA の手引きの集まり | 第11章 |
 
 ## シミュレーション
 
@@ -91,9 +100,12 @@
 | Isaac GR00T | NVIDIA の、人型ロボットなどに向けた VLA | 第6章・第7章 |
 | LEAPP | 元の語: Lightweight Export Annotations for Policy Pipelines の略。Isaac Lab の方策を、観測の作り方と行動の変換まで含めて書き出す道具 | 第6章・第7章 |
 | ドメインランダム化 | 元の語: domain〈領域〉＋ randomization〈無作為にすること〉。学習のとき、物理や見た目の条件をばらつかせ、実機の差に強くする手法 | 第7章 |
-| 刻み（ステップ） | 元の語: step〈一歩〉。制御やシミュレーションの1回分の時間。VLA は、この先の複数の刻みの動作をまとめて出す（Isaac GR00T N1.7 は 40 刻み分） | 第6章・第7章 |
+| 刻み（ステップ） | 元の語: step〈一歩〉。制御やシミュレーションの1回分の時間。学習では、重みを1回更新する単位も step と呼ぶ（第11章）。VLA は、この先の複数の刻みの動作をまとめて出す（Isaac GR00T N1.7 は 40 刻み分） | 第6章・第7章・第11章 |
 | 開ループ・閉ループ | 元の語: open loop〈開いた輪〉・closed loop〈閉じた輪〉。モデルの出力が次の入力に戻らない評価と、戻る（モデルの動作で場面が変わる）評価 | 第7章 |
 | 模倣学習 | 元の語: imitation〈まね〉＋ learning〈学習〉。人が見せたお手本の動きをまねて、動作を学ぶ方法 | 第1章・第2章・第8章 |
+| 追加学習 | 元の語: fine-tuning〈細かく調整すること〉。事前学習済みのモデルを、自分のデータでさらに学習させること | 第1章・第11章 |
+| LoRA | 元の語: Low-Rank Adaptation〈低い階数の行列による適応〉の略。元の重みを固定し、各層に足した小さな行列だけを学習させる追加学習のやり方 | 第11章 |
+| QLoRA | 元の語: Quantized LoRA〈量子化した LoRA〉の略。元の重みを 4 ビットなどに量子化してメモリを減らしたうえで、LoRA を使うやり方 | 第11章 |
 
 ## ロボットのソフトウェアと開発の進め方
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 470" width="1060" height="470" font-family="'Noto Sans JP','Yu Gothic UI','Yu Gothic','Meiryo',sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker></defs>
+<rect x="0" y="0" width="1060" height="470" fill="#ffffff"/>
+<line x1="240" y1="265.0" x2="360" y2="265.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="700" y1="265.0" x2="820" y2="265.0" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="530.0" y1="170" x2="530.0" y2="110" stroke="#333333" stroke-width="1.6" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<rect x="380" y="20" width="300" height="90" rx="6" fill="#f4fbf8" stroke="#00995c" stroke-width="1.6"/>
+<rect x="20" y="170" width="220" height="190" rx="6" fill="#ffffff" stroke="#444444" stroke-width="1.4"/>
+<rect x="360" y="170" width="340" height="190" rx="6" fill="#eef6fc" stroke="#0066cc" stroke-width="1.6"/>
+<rect x="820" y="170" width="220" height="190" rx="6" fill="#f4fbf8" stroke="#00995c" stroke-width="1.6"/>
+<rect x="20" y="410" width="22" height="22" rx="6" fill="#eef6fc" stroke="#0066cc" stroke-width="1.6"/>
+<rect x="300" y="410" width="22" height="22" rx="6" fill="#f4fbf8" stroke="#00995c" stroke-width="1.6"/>
+<rect x="560" y="410" width="22" height="22" rx="6" fill="#ffffff" stroke="#444444" stroke-width="1.4"/>
+<text x="530.0" y="55.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b3a26">大きな学習の計算機（DGX・クラウド）</text>
+<text x="530.0" y="69.5" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">大きなモデルの事前学習、</text>
+<text x="530.0" y="84.0" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">多くの GPU を使う学習</text>
+<text x="130.0" y="247.75" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">手元の PC</text>
+<text x="130.0" y="262.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">Windows・macOS・Ubuntu</text>
+<text x="130.0" y="276.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">画面・エディタ・</text>
+<text x="130.0" y="291.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">ブラウザで操作する</text>
+<text x="530.0" y="233.25" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b2a4a">DGX Spark（机の上）</text>
+<text x="530.0" y="247.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">Arm の CPU と Blackwell の GPU</text>
+<text x="530.0" y="262.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">メモリ 128 GB を CPU と GPU で共有</text>
+<text x="530.0" y="276.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">・Isaac Sim（Arm で唯一の対応）・Isaac Lab</text>
+<text x="530.0" y="291.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">・VLA・LLM の推論</text>
+<text x="530.0" y="305.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">・小さめのモデルの追加学習</text>
+<text x="930.0" y="247.75" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b3a26">Jetson Thor（ロボットの上）</text>
+<text x="930.0" y="262.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">学習した方策・VLA を</text>
+<text x="930.0" y="276.75" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">動かす。推論のエンジンは</text>
+<text x="930.0" y="291.25" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#333333">Thor の上で作り直す</text>
+<text x="300.0" y="260.0" font-size="10.5" text-anchor="middle" fill="#333333">SSH・NVIDIA Sync</text>
+<text x="760.0" y="260.0" font-size="10.5" text-anchor="middle" fill="#333333">学習したモデル</text>
+<text x="536.0" y="144.25" font-size="10.5" text-anchor="start" fill="#333333">規模が足りなければ移す</text>
+<text x="50" y="426" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">この章で扱う DGX Spark</text>
+<text x="330" y="426" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">ほかの章で扱う計算機</text>
+<text x="590" y="426" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">開発者の手元の PC</text>
+</svg>
