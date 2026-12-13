@@ -25,7 +25,7 @@
 | [四足歩行](#6-四足歩行) | 4本の脚で歩くロボットです。シミュレーションで学ばせた歩行の方策を実機に移す（Sim-to-Real）練習の題材として多く使われます。 | 10 |
 | [AMR](#7-amr) | 車輪で動き、周りを測って自分で走る移動ロボットです。地図づくり・経路の計画・ROS 2 の学習の題材になります。 | 16 |
 | [ドローン](#8-ドローン) | 空を飛ぶロボットです。飛ばす場所の決まり（登録・許可）と無線の認証に、ほかのジャンルより注意が要ります。 | 8 |
-| [追加の候補（浅い調査）](#9-追加の候補浅い調査) | 6ジャンルより浅く調べて足した候補。6ジャンルに入るもの（アーム・AMR など）と、その外のもの（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚、机の上のロボット、教育用のキットなど）を含む | 28 |
+| [追加の候補（浅い調査）](#9-追加の候補浅い調査) | 6ジャンルより浅く調べて足した候補。6ジャンルに入るもの（アーム・AMR など）と、その外のもの（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚、机の上のロボット、教育用のキットなど）を含む | 32 |
 
 ## 2. この間章の読み方
 
@@ -1824,6 +1824,54 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 
 </details>
 
+<details>
+<summary>Jueying X30・X30 Pro（Deep Robotics）</summary>
+
+- **製品**: [Jueying X30・X30 Pro](https://www.deeprobotics.cn/en/products/detail/6.html)（Deep Robotics）
+- **種類**: 産業向けの四足（"Flagship Capability, Built for Industry"。教育の節に "an industrial-grade open development platform"）
+- **価格の目安**: ［要確認］（要約のみ。注文は問い合わせ）
+- **ソフトウェアの記載**: [開発者向けの資料の一覧](https://developer.deeprobotics.cn/resources/)に X30 の文書あり。LeRobot・ROS 2・Isaac は［要確認］（要約のみ）
+- **載っている計算機**: 64ビットの8コアの産業用プロセッサ（X30 は2基、Pro は3基）。GPU は［要確認］（要約のみ）
+- **販売の手がかり**: 問い合わせで注文
+
+</details>
+
+<details>
+<summary>LYNX M20・M20 Pro・M20S（Deep Robotics）</summary>
+
+- **製品**: [LYNX M20・M20 Pro・M20S](https://www.deeprobotics.cn/en/products/detail/1.html)（Deep Robotics）
+- **種類**: 車輪脚（ページの題は "Robot dog"。種類の分け方は［要確認］）。"An industrial-grade open development platform for universities and research institutes"
+- **価格の目安**: ［要確認］（要約のみ。注文は問い合わせ）
+- **ソフトウェアの記載**: 開発者向けの資料の一覧に M20・M20S の文書あり。LeRobot・ROS 2・Isaac は［要確認］（要約のみ）
+- **載っている計算機**: 産業用プロセッサ（M20 は2基、Pro・M20S は3基）。GPU は［要確認］（要約のみ）
+- **販売の手がかり**: 問い合わせで注文
+
+</details>
+
+<details>
+<summary>LYNX S10・S10 Pro（Deep Robotics）</summary>
+
+- **製品**: [LYNX S10・S10 Pro](https://www.deeprobotics.cn/en/products/detail/2.html)（Deep Robotics）
+- **種類**: 車輪で走る全地形の移動ロボット（"Lynx S10 All Terrain Wheeled Mobile Robot"）
+- **価格の目安**: ［要確認］（要約のみ。注文は問い合わせ）
+- **ソフトウェアの記載**: ［要確認］（要約のみ。開発者向けの資料の一覧に S10 は無い）
+- **載っている計算機**: 産業用プロセッサ（S10 は1基、Pro は2基）。GPU は［要確認］（要約のみ）
+- **販売の手がかり**: 問い合わせで注文
+
+</details>
+
+<details>
+<summary>DR02・DR02 Pro（Deep Robotics）</summary>
+
+- **製品**: [DR02・DR02 Pro](https://www.deeprobotics.cn/en/products/detail/5.html)（Deep Robotics）
+- **種類**: 産業向けの、屋外でも使う人型（"The world's first industry-grade all-weather humanoid robot"。開発元の主張）。教育・研究向けに関節の制御のインターフェースを開放と記載
+- **価格の目安**: ［要確認］（要約のみ。注文は問い合わせ）
+- **ソフトウェアの記載**: ［要確認］（要約のみ。開発者向けの資料の一覧に DR02 は無い）
+- **載っている計算機**: DR02 Pro は Jetson AGX Orin（275 TOPS）が標準、AGX Thor が選択肢［要確認］（要約のみ）
+- **販売の手がかり**: 問い合わせで注文。仕様は納品の約束ではないと記載
+
+</details>
+
 100万円を超えるもの（同じ調査で見つかったもの）:
 
 - [Rivet](https://www.trossenrobotics.com/rivet)（Trossen Robotics）: フィジカルAI向けの、移動台車にアームを載せたロボット。29,995ドル〜（約480万円〜）。Jetson AGX Orin 64GB
@@ -1847,7 +1895,7 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - Holybro: X650・PX4 Vision の開発キット（ドローン）
 - 二次（検索結果だけ。公式のページは 429 で開けず）: SunFounder の PiCar-X・PiArm・Zeus Car・GalaxyRVR、Hiwonder の JetRover・JetAuto Pro・JetHexa（6脚）
 
-回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Deep Robotics・Hello Robot・Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
+回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Hello Robot・Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
 
 ## 10. まとめ
 
