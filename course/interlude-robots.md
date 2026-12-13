@@ -1877,6 +1877,8 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - [Rivet](https://www.trossenrobotics.com/rivet)（Trossen Robotics）: フィジカルAI向けの、移動台車にアームを載せたロボット。29,995ドル〜（約480万円〜）。Jetson AGX Orin 64GB
 - [Sciurus17](https://rt-net.jp/products/sciurus17/)（アールティ）: 研究用の上半身の人型（17軸）。3,300,000円（税込）。ROS・ROS 2 に標準対応と記載。受注生産
 - [UFACTORY 850](https://www.ufactory.cc/)（UFACTORY。公式サイトのトップの表示）: 産業向けのアーム。8,999ドル（約144万円）
+- [Stretch 4](https://hello-robot.com/stretch-4/)（Hello Robot）: 車輪の台車に伸び縮みするアームを載せたモバイルマニピュレータ。公式サイトのトップに「Available NoW: $29,950」（約479万円）。ROS 2 と Python の SDK（"Open source ROS 2 and Python SDK"）。LeRobot は公式の [stretch4_lerobot](https://github.com/hello-robot/stretch4_lerobot)（"Tested with LeRobot 0.6.1."。Diffusion・ACT・pi0.5 の例。pi0.5 は GPU の付いたデスクトップが要ると記載）。計算機は Jetson Orin NX（GitHub の記載。製品のページでは［要確認］）。Isaac は［要確認］（シミュレータは MuJoCo のリポジトリがある）
+- Stretch 3（Hello Robot。Stretch 4 の前の世代）: 価格と販売の状態は［要確認］（公式のページでは確かめられず、二次の情報で発表時 24,950ドル〈約399万円〉・在庫限りとされる）。公式の [stretch_ai](https://github.com/hello-robot/stretch_ai) が LeRobot（自前のフォーク）と ROS 2 のブリッジを使い、NVIDIA の GPU の付いた別の計算機を求める
 
 名前だけを見つけた製品（製品のページを開いていないので、種類も含めて［要確認］）:
 
@@ -1895,7 +1897,7 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - Holybro: X650・PX4 Vision の開発キット（ドローン）
 - 二次（検索結果だけ。公式のページは 429 で開けず）: SunFounder の PiCar-X・PiArm・Zeus Car・GalaxyRVR、Hiwonder の JetRover・JetAuto Pro・JetHexa（6脚）
 
-回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Hello Robot・Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
+回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
 
 ## 10. まとめ
 
