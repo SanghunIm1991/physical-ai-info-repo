@@ -25,7 +25,7 @@
 | [四足歩行](#6-四足歩行) | 4本の脚で歩くロボットです。シミュレーションで学ばせた歩行の方策を実機に移す（Sim-to-Real）練習の題材として多く使われます。 | 10 |
 | [AMR](#7-amr) | 車輪で動き、周りを測って自分で走る移動ロボットです。地図づくり・経路の計画・ROS 2 の学習の題材になります。 | 16 |
 | [ドローン](#8-ドローン) | 空を飛ぶロボットです。飛ばす場所の決まり（登録・許可）と無線の認証に、ほかのジャンルより注意が要ります。 | 8 |
-| [追加の候補（浅い調査）](#9-追加の候補浅い調査) | 6ジャンルより浅く調べて足した候補。6ジャンルに入るもの（アーム・AMR など）と、その外のもの（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚、机の上のロボット、教育用のキットなど）を含む | 25 |
+| [追加の候補（浅い調査）](#9-追加の候補浅い調査) | 6ジャンルより浅く調べて足した候補。6ジャンルに入るもの（アーム・AMR など）と、その外のもの（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚、机の上のロボット、教育用のキットなど）を含む | 28 |
 
 ## 2. この間章の読み方
 
@@ -1788,6 +1788,42 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 
 </details>
 
+<details>
+<summary>Oli（LimX Dynamics）</summary>
+
+- **製品**: [Oli](https://www.limxdynamics.com/en/products/oli)（LimX Dynamics）
+- **種類**: 大人の大きさの汎用の人型（"Full-Size General-Purpose Humanoid Robot"）
+- **価格の目安**: ［要確認］（要約のみ。購入の前に営業への相談を求める記載）
+- **ソフトウェアの記載**: シミュレータは Isaac Sim・MuJoCo・Gazebo に対応と記載。LeRobot・ROS 2 は［要確認］（要約のみ）
+- **載っている計算機**: 機種名は記載なし。運動制御用と知覚用に別の計算機（"independent compute for Motion Control and Perception"）
+- **販売の手がかり**: 購入と問い合わせの導線
+
+</details>
+
+<details>
+<summary>TRON 2（LimX Dynamics）</summary>
+
+- **製品**: [TRON 2](https://www.limxdynamics.com/en/products/tron2)（LimX Dynamics）
+- **種類**: 形を選べるロボット（双腕・車輪脚・二足の構成。"Multi-Form Embodied Robot"）
+- **価格の目安**: ［要確認］（要約のみ）
+- **ソフトウェアの記載**: Isaac Sim に対応と記載。ROS は "Compatible with ROS1 & ROS." とあり、ROS 2 かは［要確認］。LeRobot は［要確認］（要約のみ）
+- **載っている計算機**: ［要確認］（要約のみ）
+- **販売の手がかり**: 注文の導線（注文の前に営業への確認を求める記載）。在庫は［要確認］
+
+</details>
+
+<details>
+<summary>Luna（LimX Dynamics。公式サイトのトップの表示）</summary>
+
+- **製品**: [Luna](https://www.limxdynamics.com/en)（LimX Dynamics。公式サイトのトップの表示）
+- **種類**: 大人の大きさの、対話する人型（"Full-size Interactive Humanoid Robot"）
+- **価格の目安**: ［要確認］（製品のページを開いていない）
+- **ソフトウェアの記載**: ［要確認］（同上）
+- **載っている計算機**: ［要確認］（同上）
+- **販売の手がかり**: トップに「Buy Now」の導線
+
+</details>
+
 100万円を超えるもの（同じ調査で見つかったもの）:
 
 - [Rivet](https://www.trossenrobotics.com/rivet)（Trossen Robotics）: フィジカルAI向けの、移動台車にアームを載せたロボット。29,995ドル〜（約480万円〜）。Jetson AGX Orin 64GB
@@ -1811,7 +1847,7 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - Holybro: X650・PX4 Vision の開発キット（ドローン）
 - 二次（検索結果だけ。公式のページは 429 で開けず）: SunFounder の PiCar-X・PiArm・Zeus Car・GalaxyRVR、Hiwonder の JetRover・JetAuto Pro・JetHexa（6脚）
 
-回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、LimX・Deep Robotics・Hello Robot・Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
+回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Deep Robotics・Hello Robot・Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
 
 ## 10. まとめ
 

@@ -1532,6 +1532,9 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 | [UGOT](https://www.ubtrobot.com/en/ai-education/products/ugot/)（UBTECH） | 組み替えて7通りの形にする教育用のキット | 記載なし | 記載なし | Cortex-A55 の4コア、NPU 1 TOPS | 記載なし（問い合わせ） |
 | [Reachy Mini Hoverboard](https://www.pollen-robotics.com/reachy-mini/)（Pollen Robotics。Reachy Mini のページの表示） | Reachy Mini（Wireless）を載せて動かす車輪の台 | 149ドル（約2.4万円） | 記載なし（JS の SDK のみ） | — | 購入から90日以内に発送と表示 |
 | [YAM Pro・Ultra・BIG YAM](https://doc.i2rt.com/products/yam)（I2RT。YAM の文書のページの一覧の表示） | YAM の上位版と大型版 | 3,499ドル（約56万円）・4,299ドル（約68.8万円）・4,999ドル（約80万円） | ［要確認］ | ［要確認］ | ［要確認］ |
+| [Oli](https://www.limxdynamics.com/en/products/oli)（LimX Dynamics） | 大人の大きさの汎用の人型（"Full-Size General-Purpose Humanoid Robot"） | ［要確認］（要約のみ。購入の前に営業への相談を求める記載） | シミュレータは Isaac Sim・MuJoCo・Gazebo に対応と記載。LeRobot・ROS 2 は［要確認］（要約のみ） | 機種名は記載なし。運動制御用と知覚用に別の計算機（"independent compute for Motion Control and Perception"） | 購入と問い合わせの導線 |
+| [TRON 2](https://www.limxdynamics.com/en/products/tron2)（LimX Dynamics） | 形を選べるロボット（双腕・車輪脚・二足の構成。"Multi-Form Embodied Robot"） | ［要確認］（要約のみ） | Isaac Sim に対応と記載。ROS は "Compatible with ROS1 & ROS." とあり、ROS 2 かは［要確認］。LeRobot は［要確認］（要約のみ） | ［要確認］（要約のみ） | 注文の導線（注文の前に営業への確認を求める記載）。在庫は［要確認］ |
+| [Luna](https://www.limxdynamics.com/en)（LimX Dynamics。公式サイトのトップの表示） | 大人の大きさの、対話する人型（"Full-size Interactive Humanoid Robot"） | ［要確認］（製品のページを開いていない） | ［要確認］（同上） | ［要確認］（同上） | トップに「Buy Now」の導線 |
 
 100万円を超えるもの（同じ調査で見つかったもの）:
 
@@ -1556,4 +1559,4 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - Holybro: X650・PX4 Vision の開発キット（ドローン）
 - 二次（検索結果だけ。公式のページは 429 で開けず）: SunFounder の PiCar-X・PiArm・Zeus Car・GalaxyRVR、Hiwonder の JetRover・JetAuto Pro・JetHexa（6脚）
 
-回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、LimX・Deep Robotics・Hello Robot・Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
+回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Deep Robotics・Hello Robot・Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
