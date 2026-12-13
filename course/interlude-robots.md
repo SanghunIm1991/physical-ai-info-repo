@@ -15,7 +15,7 @@
 2. 製品を比べるときの欄（価格・載っている計算機・LeRobot / ROS 2 / Isaac の対応・供給の手がかり）を読み、「記載なし」と「［要確認］」の違いを説明できる。
 3. 気になる製品について、どこを確かめれば買う判断に近づけるか（確かめられていない点）を挙げられる。
 
-## 1. 全体像 — 6つのジャンルと、その外の製品
+## 1. 全体像 — 6つのジャンルと、追加の候補
 
 | ジャンル | 何を学ぶ題材か | 載せた製品の数 |
 |---|---|---|
@@ -25,7 +25,7 @@
 | [四足歩行](#6-四足歩行) | 4本の脚で歩くロボットです。シミュレーションで学ばせた歩行の方策を実機に移す（Sim-to-Real）練習の題材として多く使われます。 | 10 |
 | [AMR](#7-amr) | 車輪で動き、周りを測って自分で走る移動ロボットです。地図づくり・経路の計画・ROS 2 の学習の題材になります。 | 16 |
 | [ドローン](#8-ドローン) | 空を飛ぶロボットです。飛ばす場所の決まり（登録・許可）と無線の認証に、ほかのジャンルより注意が要ります。 | 8 |
-| ほかの製品（浅い調査） | ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚、机の上のロボット、教育用のキットなど | 25 |
+| [追加の候補（浅い調査）](#9-追加の候補浅い調査) | 6ジャンルより浅く調べて足した候補。6ジャンルに入るもの（アーム・AMR など）と、その外のもの（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚、机の上のロボット、教育用のキットなど）を含む | 25 |
 
 ## 2. この間章の読み方
 
@@ -526,7 +526,7 @@
 - **ソフトウェア**: ROS 2・LeRobot・Isaac は記載なし（公式ページに「関節とセンサーの制御の口を公開し、主なシミュレーションのプラットフォームに対応」とある）。自分の方策を載せる開発の機能は、二次開発の欄が EDU だけ「YES」で、AIR・R1 は「/」。SDK の名前は記載なし
 - **技適**: 製品: 記載なし（公式ページに技適・MIC・TELEC・FCC・CE の語なし。公式ショップは 429 で、国内の販売店のページは読んでおらず［要確認］）／モジュール: 記載なし（モジュール名が書かれていない）／無線: あり（Wi-Fi 6・Bluetooth 5.2。3版とも「YES」）
 - **供給の手がかり**: 公式ページに在庫・予約・納期の語なし。同じページに、サンプルの機能の一部は開発・試験中で今後公開するとの注記がある（2026-12-12 の調査による）。公式ショップの題名が「予約販売」とする情報（二次）は、2026-12-13 に 429 で確かめ直せず［要確認］。RobotShop カナダは 2026-12-13 に取り寄せ（"Available on backorder"）の表示。保証は AIR 6か月・R1 8か月・EDU 12か月
-- **メリット**: 100万円以内で、身長 1.2 m・26自由度の全身の人型を扱える。同じメーカーの人型の H1 は、Isaac Sim の付属の例で、Isaac Lab で学習させた方策で歩かせる題材になっている（[教材の第4章](../topics/04-starting-isaac-sim.md)。R1 そのものが Isaac で扱えるかは確かめていない）
+- **メリット**: 100万円以内で、身長 1.2 m・26自由度の全身の人型を扱える。同じメーカーの人型の H1 は、Isaac Sim の付属の例で、Isaac Lab で学習させた方策で歩かせる題材になっている（[教材の第4章](04-starting-isaac-sim.md)。R1 そのものが Isaac で扱えるかは確かめていない）
 - **デメリット**: 二次開発の欄は AIR・R1 とも「/」で、EDU だけ「YES」。電池は約1時間
 - **確かめられていない点**: EDU の価格（100万円以内か）。国内の代理店が R1 を扱うか。R1 そのものの Isaac・ROS 2・LeRobot の対応。計算機のボード名と OS。公式ショップの販売の状態（429）。国内の販売店の技適
 - **一次情報**: [Unitree の R1 のページ](https://www.unitree.com/R1)・[RobotShop カナダの R1 のページ](https://ca.robotshop.com/products/unitree-r1-humanoid-robot)・[GMO のニュース（日本の代理店の契約。2026-12-12 の調査で読んだ）](https://group.gmo/en/news/article/851/)
@@ -1478,11 +1478,11 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - Skydio・Betaflight を使う機体など、上のメーカー以外: 調べていません［要確認］
 - Parrot の、研究・教育向けの現行の製品: 調べていません［要確認］
 
-## 9. ほかの製品（浅い調査）
+## 9. 追加の候補（浅い調査）
 
-上の6ジャンルに載せたメーカー・販売元が扱う製品のうち、まだ載せていないもので、フィジカルAIの学習に使えそうなものです。種類を限らずに探しました（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚を組み合わせたもの、机の上の対話ロボット、教育用のキットなど）。
+上の6ジャンルに載せたメーカー・販売元の製品群から、フィジカルAIの学習に使えそうな候補を、浅く調べて足したものです。上の6ジャンルの項目より調べ方が浅いので、分けて載せています。種類は、6ジャンルに入るもの（アーム・AMR など）と、その外のもの（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚を組み合わせたもの、机の上の対話ロボット、教育用のキットなど）の両方を含みます。
 
-- **浅い調査です**: 2026-12-13 に、製品のページを1つずつ開いて読みました。価格や対応の記載は、取得ツールの要約を通して読んだもので、ページの原文で確かめ直していません。メリット・デメリットは書いていません。3〜8節の各ジャンルの表には入れていません。
+- **浅い調査です**: 2026-12-13 に、製品のページ、またはメーカーの一覧・比較のページを開いて読みました（一覧・比較のページから取った行は、そう書いています）。価格や対応の記載は、取得ツールの要約を通して読んだもので、ページの原文で確かめ直していません。メリット・デメリットは書いていません。3〜8節の各ジャンルの表には入れていません。
 - **回れていない分があります**: 時間の都合で、すべてのメーカーは回れていません（この節の末尾）。
 - 「記載なし」「［要確認］」「（二次）」の意味と価格の換算は、2節（この間章の読み方）と同じです。
 
@@ -1495,7 +1495,7 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - **種類**: 3本指の、力を制御する多指グリッパー
 - **価格の目安**: 記載なし
 - **ソフトウェアの記載**: ROS 1・ROS 2 に対応と記載。LeRobot・Isaac は記載なし
-- **載っている計算機**: ESP32（要約のみ）
+- **載っている計算機**: ESP32［要確認］（要約のみ）
 - **販売の手がかり**: 「Shop Now」の導線
 
 </details>
@@ -1669,9 +1669,9 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 </details>
 
 <details>
-<summary>Quaddle（Petoi）</summary>
+<summary>Quaddle（Petoi。機種の比較のページの表示）</summary>
 
-- **製品**: [Quaddle](https://www.petoi.com/pages/robot-comparison)（Petoi）
+- **製品**: [Quaddle](https://www.petoi.com/pages/robot-comparison)（Petoi。機種の比較のページの表示）
 - **種類**: 机の上の教育用の四足のキット（LLM の API を呼ぶ）
 - **価格の目安**: 154ドル〜（約2.5万円〜。Kickstarter の遅れての出資）
 - **ソフトウェアの記載**: 記載なし
@@ -1741,9 +1741,9 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 </details>
 
 <details>
-<summary>EarthRover Zero（FrodoBots）</summary>
+<summary>EarthRover Zero（FrodoBots。ショップの一覧のページの表示）</summary>
 
-- **製品**: [EarthRover Zero](https://shop.frodobots.com/)（FrodoBots）
+- **製品**: [EarthRover Zero](https://shop.frodobots.com/)（FrodoBots。ショップの一覧のページの表示）
 - **種類**: 屋外を走る遠隔操作・データ収集のロボット
 - **価格の目安**: 499ドル（約8.0万円。セールで 399ドル）
 - **ソフトウェアの記載**: ［要確認］
@@ -1765,9 +1765,9 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 </details>
 
 <details>
-<summary>Reachy Mini Hoverboard（Pollen Robotics）</summary>
+<summary>Reachy Mini Hoverboard（Pollen Robotics。Reachy Mini のページの表示）</summary>
 
-- **製品**: [Reachy Mini Hoverboard](https://www.pollen-robotics.com/reachy-mini/)（Pollen Robotics）
+- **製品**: [Reachy Mini Hoverboard](https://www.pollen-robotics.com/reachy-mini/)（Pollen Robotics。Reachy Mini のページの表示）
 - **種類**: Reachy Mini（Wireless）を載せて動かす車輪の台
 - **価格の目安**: 149ドル（約2.4万円）
 - **ソフトウェアの記載**: 記載なし（JS の SDK のみ）
@@ -1777,9 +1777,9 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 </details>
 
 <details>
-<summary>YAM Pro・Ultra・BIG YAM（I2RT）</summary>
+<summary>YAM Pro・Ultra・BIG YAM（I2RT。YAM の文書のページの一覧の表示）</summary>
 
-- **製品**: [YAM Pro・Ultra・BIG YAM](https://doc.i2rt.com/products/yam)（I2RT）
+- **製品**: [YAM Pro・Ultra・BIG YAM](https://doc.i2rt.com/products/yam)（I2RT。YAM の文書のページの一覧の表示）
 - **種類**: YAM の上位版と大型版
 - **価格の目安**: 3,499ドル（約56万円）・4,299ドル（約68.8万円）・4,999ドル（約80万円）
 - **ソフトウェアの記載**: ［要確認］
@@ -1792,19 +1792,19 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 
 - [Rivet](https://www.trossenrobotics.com/rivet)（Trossen Robotics）: フィジカルAI向けの、移動台車にアームを載せたロボット。29,995ドル〜（約480万円〜）。Jetson AGX Orin 64GB
 - [Sciurus17](https://rt-net.jp/products/sciurus17/)（アールティ）: 研究用の上半身の人型（17軸）。3,300,000円（税込）。ROS・ROS 2 に標準対応と記載。受注生産
-- [UFACTORY 850](https://www.ufactory.cc/)（UFACTORY）: 産業向けのアーム。8,999ドル（約144万円）
+- [UFACTORY 850](https://www.ufactory.cc/)（UFACTORY。公式サイトのトップの表示）: 産業向けのアーム。8,999ドル（約144万円）
 
 名前だけを見つけた製品（製品のページを開いていないので、種類も含めて［要確認］）:
 
-- Elephant Robotics: myGripper F100・F100S（グリッパー）、myBuddy 280（小型の双腕）、myAGV の各版（移動台車）、mechArm 270・ultraArm・myPalletizer、metaCat・metaDog
+- Elephant Robotics: myGripper F100・F100S（グリッパー）、myBuddy 280（小型の双腕）、mechArm 270・ultraArm・myPalletizer、metaCat・metaDog
 - Seeed（[ロボットの手引きの一覧](https://wiki.seeedstudio.com/robotics_page/)）: AmazingHand（多指ハンド）、StackForce Mini（車輪と脚）、Atom（小型の人型）
 - Waveshare（[ロボットの製品の一覧](https://www.waveshare.com/product/robotics.htm)）: PiRacer・PiRacer Pro・JetRacer（レーシングカー）、AlphaBot2（車輪の教育キット）、Raspberry Pi 用の4軸の小型アーム
-- Unitree（[公式サイト](https://www.unitree.com/)）: 多指ハンド Dex3-1・Dex5-1、アーム D1-T、人型 G1+・H1・H2、四足 A2・B2 ほか（価格の表示なし）
+- Unitree（[公式サイト](https://www.unitree.com/)）: 多指ハンド Dex3-1・Dex5-1、アーム D1-T、人型 G1+・H2、四足 A2・B2 ほか（価格の表示なし）
 - Dobot: Magician E6・Magician Lite・Magician Go など教育用のアーム
-- ROBOTIS: グリッパー RH-P12-RN、人型 OP3 ほか
+- ROBOTIS: グリッパー RH-P12-RN ほか
 - アールティ: CRANE+ V2（アーム）、Jetson Nano Mouse（移動）、スタックチャン アールティver.（机の上のロボット）
 - UBTECH: Alpha Mini（小型の人型）、uKit（教育キット）
-- 近藤科学（[KXR シリーズ](https://kondo-robot.com/product-category/robot/kxrseries)）: KXR-A3S（3軸アーム）・KXR-A5 アーム型・カメ型・ローバー型
+- 近藤科学（[KXR シリーズ](https://kondo-robot.com/product-category/robot/kxrseries)）: KXR-A5 アーム型・カメ型・ローバー型
 - Trossen Robotics: TRumi（手で持って操作のデータを集める装置）
 - Pollen Robotics: Reachy 2（人型）
 - Husarion: Lynx（無人の地上車）
