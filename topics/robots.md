@@ -1539,6 +1539,9 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 | [LYNX M20・M20 Pro・M20S](https://www.deeprobotics.cn/en/products/detail/1.html)（Deep Robotics） | 車輪脚（ページの題は "Robot dog"。種類の分け方は［要確認］）。"An industrial-grade open development platform for universities and research institutes" | ［要確認］（要約のみ。注文は問い合わせ） | 開発者向けの資料の一覧に M20・M20S の文書あり。LeRobot・ROS 2・Isaac は［要確認］（要約のみ） | 産業用プロセッサ（M20 は2基、Pro・M20S は3基）。GPU は［要確認］（要約のみ） | 問い合わせで注文 |
 | [LYNX S10・S10 Pro](https://www.deeprobotics.cn/en/products/detail/2.html)（Deep Robotics） | 車輪で走る全地形の移動ロボット（"Lynx S10 All Terrain Wheeled Mobile Robot"） | ［要確認］（要約のみ。注文は問い合わせ） | ［要確認］（要約のみ。開発者向けの資料の一覧に S10 は無い） | 産業用プロセッサ（S10 は1基、Pro は2基）。GPU は［要確認］（要約のみ） | 問い合わせで注文 |
 | [DR02・DR02 Pro](https://www.deeprobotics.cn/en/products/detail/5.html)（Deep Robotics） | 産業向けの、屋外でも使う人型（"The world's first industry-grade all-weather humanoid robot"。開発元の主張）。教育・研究向けに関節の制御のインターフェースを開放と記載 | ［要確認］（要約のみ。注文は問い合わせ） | ［要確認］（要約のみ。開発者向けの資料の一覧に DR02 は無い） | DR02 Pro は Jetson AGX Orin（275 TOPS）が標準、AGX Thor が選択肢［要確認］（要約のみ） | 問い合わせで注文。仕様は納品の約束ではないと記載 |
+| [Gen3](https://www.kinovarobotics.com/product/gen3-robots)（Kinova） | 研究用の6自由度・7自由度のアーム（Gen3 lite の上位） | ［要確認］（要約のみ。デモの依頼・問い合わせの導線） | ROS 1・ROS 2 に対応と記載（"Yes, ROS 1 and 2 works with Gen3."）。公式の [ros2_kortex](https://github.com/Kinovarobotics/ros2_kortex) は Humble・Jazzy・Rolling、シミュレータは Gazebo。LeRobot・Isaac は［要確認］（要約のみ） | 制御の箱を内蔵（"embedded controller"） | 問い合わせ |
+| [Link 6](https://www.kinovarobotics.com/product/link-6)（Kinova） | 産業向けの6軸の協働アーム（"Kinova's newest robot"） | ［要確認］（要約のみ。見積もりの依頼の導線） | ROS 2 に対応と記載。公式の [ros2_link6](https://github.com/Kinovarobotics/ros2_link6) は Jazzy、シミュレータは Gazebo Harmonic。LeRobot・Isaac は［要確認］（要約のみ） | 別の箱の制御器（Intel Core i7・8 GB・128 GB SSD）。GPU は［要確認］（要約のみ） | 見積もりの依頼 |
+| [Jaco](https://www.kinovarobotics.com/product/jaco)（Kinova） | 車いすの利用者を助ける支援用のアーム（"assistive robotic arm"） | ［要確認］（要約のみ） | ［要確認］（要約のみ。公式の GitHub に Jaco2 用の kinova-ros の名前がある） | ［要確認］（要約のみ） | 問い合わせ |
 
 100万円を超えるもの（同じ調査で見つかったもの）:
 
@@ -1563,6 +1566,7 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - Pollen Robotics: Reachy 2（人型）
 - Husarion: Lynx（無人の地上車）
 - Holybro: X650・PX4 Vision の開発キット（ドローン）
+- Kinova: KIMA（医療用。公式の GitHub に ros2_kima の名前がある）
 - 二次（検索結果だけ。公式のページは 429 で開けず）: SunFounder の PiCar-X・PiArm・Zeus Car・GalaxyRVR、Hiwonder の JetRover・JetAuto Pro・JetHexa（6脚）
 
-回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
+回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Hugging Face / The Robot Studio の追加の製品（手を付けていない）。

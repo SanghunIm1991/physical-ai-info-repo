@@ -25,7 +25,7 @@
 | [四足歩行](#6-四足歩行) | 4本の脚で歩くロボットです。シミュレーションで学ばせた歩行の方策を実機に移す（Sim-to-Real）練習の題材として多く使われます。 | 10 |
 | [AMR](#7-amr) | 車輪で動き、周りを測って自分で走る移動ロボットです。地図づくり・経路の計画・ROS 2 の学習の題材になります。 | 16 |
 | [ドローン](#8-ドローン) | 空を飛ぶロボットです。飛ばす場所の決まり（登録・許可）と無線の認証に、ほかのジャンルより注意が要ります。 | 8 |
-| [追加の候補（浅い調査）](#9-追加の候補浅い調査) | 6ジャンルより浅く調べて足した候補。6ジャンルに入るもの（アーム・AMR など）と、その外のもの（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚、机の上のロボット、教育用のキットなど）を含む | 32 |
+| [追加の候補（浅い調査）](#9-追加の候補浅い調査) | 6ジャンルより浅く調べて足した候補。6ジャンルに入るもの（アーム・AMR など）と、その外のもの（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚、机の上のロボット、教育用のキットなど）を含む | 35 |
 
 ## 2. この間章の読み方
 
@@ -1872,6 +1872,42 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 
 </details>
 
+<details>
+<summary>Gen3（Kinova）</summary>
+
+- **製品**: [Gen3](https://www.kinovarobotics.com/product/gen3-robots)（Kinova）
+- **種類**: 研究用の6自由度・7自由度のアーム（Gen3 lite の上位）
+- **価格の目安**: ［要確認］（要約のみ。デモの依頼・問い合わせの導線）
+- **ソフトウェアの記載**: ROS 1・ROS 2 に対応と記載（"Yes, ROS 1 and 2 works with Gen3."）。公式の [ros2_kortex](https://github.com/Kinovarobotics/ros2_kortex) は Humble・Jazzy・Rolling、シミュレータは Gazebo。LeRobot・Isaac は［要確認］（要約のみ）
+- **載っている計算機**: 制御の箱を内蔵（"embedded controller"）
+- **販売の手がかり**: 問い合わせ
+
+</details>
+
+<details>
+<summary>Link 6（Kinova）</summary>
+
+- **製品**: [Link 6](https://www.kinovarobotics.com/product/link-6)（Kinova）
+- **種類**: 産業向けの6軸の協働アーム（"Kinova's newest robot"）
+- **価格の目安**: ［要確認］（要約のみ。見積もりの依頼の導線）
+- **ソフトウェアの記載**: ROS 2 に対応と記載。公式の [ros2_link6](https://github.com/Kinovarobotics/ros2_link6) は Jazzy、シミュレータは Gazebo Harmonic。LeRobot・Isaac は［要確認］（要約のみ）
+- **載っている計算機**: 別の箱の制御器（Intel Core i7・8 GB・128 GB SSD）。GPU は［要確認］（要約のみ）
+- **販売の手がかり**: 見積もりの依頼
+
+</details>
+
+<details>
+<summary>Jaco（Kinova）</summary>
+
+- **製品**: [Jaco](https://www.kinovarobotics.com/product/jaco)（Kinova）
+- **種類**: 車いすの利用者を助ける支援用のアーム（"assistive robotic arm"）
+- **価格の目安**: ［要確認］（要約のみ）
+- **ソフトウェアの記載**: ［要確認］（要約のみ。公式の GitHub に Jaco2 用の kinova-ros の名前がある）
+- **載っている計算機**: ［要確認］（要約のみ）
+- **販売の手がかり**: 問い合わせ
+
+</details>
+
 100万円を超えるもの（同じ調査で見つかったもの）:
 
 - [Rivet](https://www.trossenrobotics.com/rivet)（Trossen Robotics）: フィジカルAI向けの、移動台車にアームを載せたロボット。29,995ドル〜（約480万円〜）。Jetson AGX Orin 64GB
@@ -1895,9 +1931,10 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - Pollen Robotics: Reachy 2（人型）
 - Husarion: Lynx（無人の地上車）
 - Holybro: X650・PX4 Vision の開発キット（ドローン）
+- Kinova: KIMA（医療用。公式の GitHub に ros2_kima の名前がある）
 - 二次（検索結果だけ。公式のページは 429 で開けず）: SunFounder の PiCar-X・PiArm・Zeus Car・GalaxyRVR、Hiwonder の JetRover・JetAuto Pro・JetHexa（6脚）
 
-回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
+回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
 
 ## 10. まとめ
 
