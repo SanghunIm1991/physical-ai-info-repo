@@ -6,7 +6,7 @@
 
 - **公開の時点の情報です**: リンクと内容は、各項目の確認日（2026-12-12〜13）に調べたときのものです。リンクは、そのときに開けたページだけを載せ、その後は確かめ直していません。価格・在庫・販売の状態・リンク先は変わりやすく、**最新かは確かめていません**。買う前に、販売元のページで確かめてください。
 - **調べた時点**: 2026-12-12 に製品のページを読み、2026-12-13 に価格・載っている計算機・供給の手がかりを、ページの原文の引用で確かめ直しました。確かめ直せなかった値は、「2026-12-12 の調査による」と断るか、［要確認］を付けます。
-- **範囲**: 価格が100万円以内の製品で、5〜30万円のものを優先しました。ジャンルは、アーム・双腕・ヒューマノイドと二足歩行・四足歩行・AMR（自律移動ロボット）・ドローンの6つで、それぞれ複数のメーカーから選びました。ページを読めなかった製品も外さずに載せ、100万円を超える製品と調べていない製品は、各ジャンルの末尾に名前だけを挙げます。範囲の上限を少し超える、または価格が上下にまたがる製品は、項目に残しました（OpenArm）。見積もりの依頼・問い合わせはしていません。
+- **範囲**: 価格が100万円以内の製品で、5〜30万円のものを優先しました。ジャンルは、アーム・双腕・ヒューマノイドと二足歩行・四足歩行・AMR（自律移動ロボット）・ドローンの6つで、それぞれ複数のメーカーから選びました。ページを読めなかった製品も外さずに載せ、100万円を超える製品と調べていない製品は、各ジャンルの末尾に名前だけを挙げます。範囲の上限を少し超える、または価格が上下にまたがる製品は、項目に残しました（OpenArm）。見積もりの依頼・問い合わせはしていません。6つのジャンルの外の製品（ハンド・移動台車にアームを載せたものなど）は、末尾の「[ほかの製品（既存のメーカーの製品群から。浅い調査）](#ほかの製品既存のメーカーの製品群から浅い調査)」に、浅い調査として分けて載せました。
 - **見出しはジャンルごと**に分けています（`templates/item.md` の種類の見出しの代わり）。すべて種類は「製品」です。
 - **［要確認］**: 調べたが確かめられなかった欄です（まだ調べる余地がある、という意味で、判断を保留しているのではありません）。括弧に理由を書きます（ページを開けなかった〈429 = アクセスが多すぎるとして断られた、404 など〉、要約でしか読めなかった、確かめる先のページが分からない、など）。管理者が確かめ、分かったものから直します。
 - **「記載なし」**: ページの該当の部分を読めたが、書かれていなかったものです。書かれていないことは、その機能や対応が無いことを意味しません。
@@ -1496,3 +1496,64 @@ AMR（自律移動ロボット）として、ここでは車輪やクローラ�
 - 国内の教育用ドローンのメーカー: 調べていません［要確認］
 - Skydio・Betaflight を使う機体など、上のメーカー以外: 調べていません［要確認］
 - Parrot の、研究・教育向けの現行の製品: 調べていません［要確認］
+
+## ほかの製品（既存のメーカーの製品群から。浅い調査）
+
+上の6ジャンルに載せたメーカー・販売元が扱う製品のうち、まだ載せていないもので、フィジカルAIの学習に使えそうなものです。種類を限らずに探しました（ハンド・グリッパー、移動台車にアームを載せたもの、車輪と脚を組み合わせたもの、机の上の対話ロボット、教育用のキットなど）。
+
+- **浅い調査です**: 2026-12-13 に、製品のページを1つずつ開いて読みました。価格や対応の記載は、取得ツールの要約を通して読んだもので、ページの原文で確かめ直していません。メリット・デメリットは書いていません。上の一覧の表には入れていません。
+- **回れていない分があります**: 時間の都合で、すべてのメーカーは回れていません（この節の末尾）。
+- 「記載なし」「［要確認］」「（二次）」の意味と価格の換算は、[このファイルの読み方](#このファイルの読み方)と同じです。
+
+| 製品（メーカー） | 種類 | 価格の目安 | ソフトウェアの記載 | 載っている計算機 | 販売の手がかり |
+|---|---|---|---|---|---|
+| [myGripper H100](https://www.elephantrobotics.com/en/mygripper-h100-en/)（Elephant Robotics） | 3本指の、力を制御する多指グリッパー | 記載なし | ROS 1・ROS 2 に対応と記載。LeRobot・Isaac は記載なし | ESP32（要約のみ） | 「Shop Now」の導線 |
+| [Mercury X1](https://www.elephantrobotics.com/en/mercury-x1-en/)（Elephant Robotics） | 車輪で動く人型（19自由度） | 記載なし（100万円以内かは［要確認］） | ROS の語はあるが ROS 2 かは記載なし。LeRobot・Isaac は記載なし | Jetson Orin Nano Super 8GB | 「Shop Now」の導線 |
+| [StarAI Robotic Arm](https://wiki.seeedstudio.com/lerobot_starai_arm/)（Seeed の手引き） | 操作する腕と動く腕の組の、LeRobot 用のアーム（Viola: 到達 470 mm・可搬 300 g、Cello: 670 mm・750 g） | ［要確認］（購入のページを開いていない） | LeRobot ○・ROS 2 ○（MoveIt 2）。Isaac は記載なし | 制御は PC か Jetson Orin（JetPack 6.0 以上） | ［要確認］ |
+| [xArm 5・6・7](https://www.ufactory.cc/products/ufactory-xarm-series)（UFACTORY） | 5〜7軸の協働アーム（可搬 3〜5 kg、リーチ 700 mm） | 5,299ドル〜（約85万円〜。上位の構成は未確認） | ROS 2 のパッケージあり。LeRobot はリポジトリへのリンクのみ。Isaac Sim に対応と表示 | 制御の箱 | 「Shop Now」・見積もりの依頼 |
+| [OMY シリーズ](https://www.generationrobots.com/en/404353-omy-series-robotic-manipulator.html)（ROBOTIS。仏 Generation Robots のページ） | 研究・模倣学習向けの6軸のアーム（AI3M は操作する腕とのキット） | 3,291.60ユーロ（税込。約57.6万円。どの型番の価格かは［要確認］） | ROS 2 ○。LeRobot・Isaac は記載なし | 記載なし | 納期 8〜10週間の表示 |
+| [CRANE-X7](https://rt-net.jp/products/crane-x7/)（アールティ） | 研究・開発向けの7自由度のアーム | 990,000円（税込） | ROS・ROS 2 に標準対応と記載。LeRobot・Isaac は記載なし | 記載なし | 受注生産。納期は約1.5か月 |
+| [Panthera-HT](https://hightorquerobotics.com/Panthera-HT_Hub/index_en.html)（HighTorque） | オープンソースの6軸のアーム（到達 860 mm） | 記載なし | ROS 2・LeRobot に対応と記載。Isaac は記載なし | 記載なし（通信は CAN-FD） | 「BUY」のリンク。仕様の欄に未記入に見える値がある |
+| [JetArm](https://www.robotshop.com/products/hiwonder-jetarm-jetson-nano-robot-arm-ros-open-source-vision-recognition-program-robot-standard-kit-with-jetson-orin-nano-8gb)（Hiwonder。RobotShop のページ） | ROS の学習用の6自由度のアーム。深度カメラ付き | 1,289.99ドル（約20.6万円。Jetson Orin Nano 8GB の版） | [マニュアル](https://wiki.hiwonder.com/projects/JetArm/en/jetarm-orin-nano/docs/1.Getting_Ready.html)に ROS 1・ROS 2 の章。LeRobot・Isaac は記載なし | Jetson Nano・Orin Nano・Orin NX から選ぶ | RobotShop に在庫あり（"In stock"） |
+| [Z1](https://www.unitree.com/z1)（Unitree） | 移動ロボットに載せる6軸のアーム（可搬 2 kg〜、リーチ 740 mm） | 記載なし | 記載なし | 記載なし | 記載なし |
+| [HX5-D20](https://ai.robotis.com/hands/introduction_hands.html)（ROBOTIS） | 20自由度の多指ハンド（指先に触覚センサー） | 記載なし | 記載なし | 記載なし | 記載なし |
+| [AI Worker](https://ai.robotis.com/ai_worker/introduction_ai_worker.html)（ROBOTIS） | 移動台車に載った双腕の半人型（腕は7自由度） | 記載なし | 文書の目次に Isaac Sim・Isaac Lab・GR00T の項目。ROS 2・LeRobot は記載なし | 記載なし | 記載なし |
+| [DOBOT E6 ROS Mobile Platform](https://www.dobot-robots.com/products/education/ros-mobile-platform.html)（Dobot） | 教育向けの、台車にアームを載せたもの | 記載なし（問い合わせのフォーム） | ROS で開発できると記載（ROS 2 かは記載なし） | 産業用 PC | 記載なし |
+| [DOBOT X-Trainer](https://www.dobot-robots.com/products/humanoid-robots/x-trainer.html)（Dobot） | AI のデータ収集と学習のためのロボットのシステム | 記載なし | SDK・API のみ記載 | 記載なし | 記載なし（問い合わせ） |
+| [Go2-W](https://www.unitree.com/go2-w)（Unitree） | 脚の先に車輪がある四足 | 記載なし | 二次開発の手引きのみ記載 | 8コアの CPU。Orin NX は任意の拡張 | 記載なし |
+| [Bittle X V2+Arm](https://www.petoi.com/pages/bittle-robot-dog-model-overview)（Petoi） | 腕とグリッパーを付けた小型の四足 | 335.99ドル〜（約5.4万円〜。定価 449ドル） | ROS・LeRobot・Isaac は記載なし | ESP32 の基板の記載（この版の基板かは明示なし）。Raspberry Pi を載せられる | 購入の導線あり |
+| [Quaddle](https://www.petoi.com/pages/robot-comparison)（Petoi） | 机の上の教育用の四足のキット（LLM の API を呼ぶ） | 154ドル〜（約2.5万円〜。Kickstarter の遅れての出資） | 記載なし | Raspberry Pi Zero のソケット | 「1月に届く」との表示 |
+| [PIPPY](https://www.waveshare.com/product/robotics/pippy.htm)（Waveshare） | 犬型の四足。カメラで物を見分ける | 109.99〜247.99ドル（約1.8〜4.0万円） | 記載なし | Raspberry Pi 4（別売りの可能性） | 「Add to Cart」 |
+| [JetRacer Pro AI Kit](https://www.waveshare.com/product/robotics/jetracer-pro-ai-kit.htm)（Waveshare） | 自律走行のレーシングカー（DonkeyCar 対応） | 255.99〜814.99ドル（約4.1〜13.0万円） | ROS・LeRobot・Isaac は記載なし | Jetson Nano | 「Add to Cart」 |
+| [ROSbot XL](https://husarion.com/manuals/rosbot-xl/overview/)（Husarion） | 屋内の AMR | 記載なし（ストアへ誘導） | ROS 2 ○（Nav2 など）。LeRobot・Isaac は記載なし | Raspberry Pi 5（8GB）が標準。Jetson Orin Nano の構成もある | すぐに注文できると記載 |
+| [Panther](https://husarion.com/manuals/panther/overview/)（Husarion） | 屋外の無人の地上車 | 記載なし（見積もり） | ROS・ROS 2 のドライバーあり | Jetson Orin NX などから選ぶ | 見積もりで購入 |
+| [Dingo](https://clearpathrobotics.com/dingo-indoor-mobile-robot/)（Clearpath Robotics） | 屋内の小型の移動ロボット | 記載なし（見積もり） | ROS 2 Jazzy。Isaac は記載なし | 構成により Jetson AGX Orin など | 見積もりで購入 |
+| [EarthRover Zero](https://shop.frodobots.com/)（FrodoBots） | 屋外を走る遠隔操作・データ収集のロボット | 499ドル（約8.0万円。セールで 399ドル） | ［要確認］ | ［要確認］ | 「Sold Out」の表示 |
+| [UGOT](https://www.ubtrobot.com/en/ai-education/products/ugot/)（UBTECH） | 組み替えて7通りの形にする教育用のキット | 記載なし | 記載なし | Cortex-A55 の4コア、NPU 1 TOPS | 記載なし（問い合わせ） |
+| [Reachy Mini Hoverboard](https://www.pollen-robotics.com/reachy-mini/)（Pollen Robotics） | Reachy Mini（Wireless）を載せて動かす車輪の台 | 149ドル（約2.4万円） | 記載なし（JS の SDK のみ） | — | 購入から90日以内に発送と表示 |
+| [YAM Pro・Ultra・BIG YAM](https://doc.i2rt.com/products/yam)（I2RT） | YAM の上位版と大型版 | 3,499ドル（約56万円）・4,299ドル（約68.8万円）・4,999ドル（約80万円） | ［要確認］ | ［要確認］ | ［要確認］ |
+
+100万円を超えるもの（同じ調査で見つかったもの）:
+
+- [Rivet](https://www.trossenrobotics.com/rivet)（Trossen Robotics）: フィジカルAI向けの、移動台車にアームを載せたロボット。29,995ドル〜（約480万円〜）。Jetson AGX Orin 64GB
+- [Sciurus17](https://rt-net.jp/products/sciurus17/)（アールティ）: 研究用の上半身の人型（17軸）。3,300,000円（税込）。ROS・ROS 2 に標準対応と記載。受注生産
+- [UFACTORY 850](https://www.ufactory.cc/)（UFACTORY）: 産業向けのアーム。8,999ドル（約144万円）
+
+名前だけを見つけた製品（製品のページを開いていないので、種類も含めて［要確認］）:
+
+- Elephant Robotics: myGripper F100・F100S（グリッパー）、myBuddy 280（小型の双腕）、myAGV の各版（移動台車）、mechArm 270・ultraArm・myPalletizer、metaCat・metaDog
+- Seeed（[ロボットの手引きの一覧](https://wiki.seeedstudio.com/robotics_page/)）: AmazingHand（多指ハンド）、StackForce Mini（車輪と脚）、Atom（小型の人型）
+- Waveshare（[ロボットの製品の一覧](https://www.waveshare.com/product/robotics.htm)）: PiRacer・PiRacer Pro・JetRacer（レーシングカー）、AlphaBot2（車輪の教育キット）、Raspberry Pi 用の4軸の小型アーム
+- Unitree（[公式サイト](https://www.unitree.com/)）: 多指ハンド Dex3-1・Dex5-1、アーム D1-T、人型 G1+・H1・H2、四足 A2・B2 ほか（価格の表示なし）
+- Dobot: Magician E6・Magician Lite・Magician Go など教育用のアーム
+- ROBOTIS: グリッパー RH-P12-RN、人型 OP3 ほか
+- アールティ: CRANE+ V2（アーム）、Jetson Nano Mouse（移動）、スタックチャン アールティver.（机の上のロボット）
+- UBTECH: Alpha Mini（小型の人型）、uKit（教育キット）
+- 近藤科学（[KXR シリーズ](https://kondo-robot.com/product-category/robot/kxrseries)）: KXR-A3S（3軸アーム）・KXR-A5 アーム型・カメ型・ローバー型
+- Trossen Robotics: TRumi（手で持って操作のデータを集める装置）
+- Pollen Robotics: Reachy 2（人型）
+- Husarion: Lynx（無人の地上車）
+- Holybro: X650・PX4 Vision の開発キット（ドローン）
+- 二次（検索結果だけ。公式のページは 429 で開けず）: SunFounder の PiCar-X・PiArm・Zeus Car・GalaxyRVR、Hiwonder の JetRover・JetAuto Pro・JetHexa（6脚）
+
+回れていないメーカー（［要確認］）: AgileX（前の調査で 429）、Bitcraze（403）、SunFounder・Hiwonder・Yahboom の公式（429）、Noetix・DJI（本文を読めず）、LimX・Deep Robotics・Hello Robot・Kinova・Hugging Face / The Robot Studio の追加の製品（手を付けていない）。
