@@ -258,7 +258,7 @@ DGX OS のページによれば、DGX OS の更新は、出てから2年の間�
 - Isaac Sim（要件のページは 6.0 の制約として記載）では cuRobo・cuMotion が使えず、Isaac Lab 3.0.0 では XR の遠隔操作・画面の送り出しなどが対応も検証もされていない。GR00T の推論は対象だが、DGX Spark での追加学習の公式の手順と数字は、読んだ範囲には無い。
 - 手元の PC からは、NVIDIA Sync か、SSH の通信口の転送でつなぐ。版は DGX OS の更新でまとめて変わるので、道具ごとの要件と照らしてから更新する。DGX Dashboard は NVIDIA Sync か SSH の転送で開け、通信口をネットワークに直接開く必要はない。`docker` のグループに入れるユーザーは絞る。
 
-これで教材の本文は終わりです。用語は [用語集](glossary.md) で確かめられます。全体の流れは [第1章](01-overview.md) と [教材の入口](README.md) で見直せます。DGX Spark の新しい情報は、[`topics/nvidia.md`](../topics/nvidia.md#dgx-spark) で追いかけてください。
+これで教材の本文は終わりです。続く[間章](interlude-robots.md)では、学習させたものを実機で試すための市販のロボットを、ジャンルごとに並べています。用語は [用語集](glossary.md) で確かめられます。全体の流れは [第1章](01-overview.md) と [教材の入口](README.md) で見直せます。DGX Spark の新しい情報は、[`topics/nvidia.md`](../topics/nvidia.md#dgx-spark) で追いかけてください。
 
 ## 出典
 
